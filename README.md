@@ -15,6 +15,7 @@ It's plain HTML, CSS and a little JavaScript, served as it is by GitHub Pages fr
 - `threadmix/`: ThreadMix Auto DJ's website.
 - `robin-coco/`: Robin & Coco's website, with its privacy policy (`robin-coco/privacy/`). See [Robin & Coco](#robin--coco).
 - `armada-zero/`: Armada Zero: Firestorm's website, with its privacy policy (`armada-zero/privacy/`). Plain HTML and CSS, no scripts. Its type, `armada-zero/fonts/armada-pixel.ttf`, is the game's own pixel font, built by `armada-zero/tools/make_font.py`.
+- `cozy-chaos/`: Cozy Chaos: Pixel Fireplace's website, with its privacy policy (`cozy-chaos/privacy/`). See [Cozy Chaos](#cozy-chaos).
 - `tools/make_images.py`: draws the icons and the link-preview picture (`assets/og.png`). Run it again if the look changes: `python tools/make_images.py` (it needs Pillow).
 
 ## To see it on your own computer
@@ -35,11 +36,11 @@ A track in `index.html` has:
 - `<span class="status live">`, `wip` or `soon`: the colour of the square before its status (green, orange or blue). The words are whatever you write.
 - an `.art` (a link, if the project has somewhere to go), the `.notes`, the `.tags`, and `.links` if there are any.
 
-The first five are full width. The ones in `<div class="b-grid">` are the smaller ones, two to a row; add `small` to the track's classes there.
+The first six are full width. The ones in `<div class="b-grid">` are the smaller ones, two to a row; add `small` to the track's classes there.
 
-To add a project: copy a track, give it the next number, and change the "Nine projects" in the hero, the "9 tracks" under Tracklist and on the cassette's label (`independent software · 9 tracks`, in the `<svg>` in `index.html` and in `tools/make_images.py`).
+To add a project: copy a track, give it the next number, and change the "Ten projects" in the hero, the "10 tracks" under Tracklist and on the cassette's label (`independent software · 10 tracks`, in the `<svg>` in `index.html` and in `tools/make_images.py`).
 
-**When something comes out:** Robin & Coco and Ensemble Reader say "Coming to Google Play", and have no links yet. When they're live, change the status to `<span class="status live">Released</span>` and add, after the tags:
+**When something comes out:** Robin & Coco, Cozy Chaos and Ensemble Reader say "Coming to Google Play", and have no links yet. When they're live, change the status to `<span class="status live">Released</span>` and add, after the tags:
 
 ```html
 <p class="links">
@@ -56,6 +57,7 @@ Where the pictures come from:
 | Armada Zero: Firestorm | `armada-zero.png` | a capture of the hangar screen (`spaceshooter/test_output/m4_art`) |
 | Robin & Coco | `robin-coco.png` | the Play feature graphic (`watchfaces/store/roomie`) |
 | ThreadMix Auto DJ | `threadmix.webp` | the turntable visualizer (`threadmix/assets/shots`) |
+| Cozy Chaos: Pixel Fireplace | `cozy-chaos.png` | the Play feature graphic (`holidayfireplace/store`) |
 | ESP32 projects | `gremlin-moods.png` | Gremlin's 15 moods in a row, 32 x 24 each, from `esp32/tools/sprite_preview.py`. `js/site.js` has the list of moods it shows, and which frame each is |
 | The Last Herald on the Amiga | `amiga.png` | the Amiga's own display (`last-herald/assets/amiga/square.png`) |
 | D&D character sheet | none | drawn in the page (the `<svg class="arcane">`). Replace it with a screenshot when there's one to show |
@@ -102,6 +104,20 @@ For as long as both copies of a site are up, a change to one has to be made in t
 **When it's out on Google Play:** in `index.html`, under "Get Robin & Coco", there's a comment with the link to put in place of "Coming soon to Google Play". On the hub, change the track's status to `<span class="status live">Released</span>`.
 
 Google Play has the watch faces' privacy policy as `https://logge.github.io/last-herald/watchfaces/privacy/` (the copy here is at `/last-herald/watchfaces/privacy/`). Robin & Coco's listing can be given `https://sideblabs.com/robin-coco/privacy/` instead.
+
+## Cozy Chaos
+
+`cozy-chaos/` is Cozy Chaos: Pixel Fireplace's own small site, **https://sideblabs.com/cozy-chaos/**, made here (the app's repository is `holidayfireplace`). It looks like the app: the cabin's log wall, the stream's red LIVE, and the room itself at the top, on a TV.
+
+- `index.html`: the page. The bar at the top, on every page, has the way back to Side B Labs; the foot has it again.
+- `privacy/`: its privacy policy, **https://sideblabs.com/cozy-chaos/privacy/**, the address to give Google Play. It's the app's own (`holidayfireplace/store/privacy-policy.md`) with the headings the other policies here have. It gives no email address: its Contact links to the hub's form. If the app starts saving or sending anything, change it here first.
+- `css/site.css`: the look. Its type is the hub's Pixelify Sans (`fonts/`).
+- `js/room.js`: the fireplace at the top, alive. It's the app's own engine in JavaScript (its `engine/Fire.kt`, `Scene.kt`, `Stage.kt`, `Badge.kt`, `Broadcast.kt`, and five of `engine/gags/`: the police lights, the house moving, the fire walking out, the avalanche and the signal lost), drawing the room at its own size, 320 x 180. The gags with characters (the man in the trench coat) aren't in it: they're in the pictures. If the app's fire or a gag changes, change it here too.
+- `js/site.js`: puts it on the page, over the still picture, twenty times a second while it's on the screen: the room on one canvas (tilted and shaken as the camera is), the badge on another (it never tilts). A press on it, or on the button under it, starts the next gag; left alone, the first comes after 20 seconds, as on the app's wallpaper. Without scripts, or with reduced motion asked for, the still picture stays.
+- `assets/room.png`: the room as the app has it (`fireplace/src/main/res/drawable-nodpi/room_cabin_1_wide.png`): no flames painted in, and the logs in front of the fire marked by an alpha of 254, which `js/room.js` reads, so keep the file as it is (don't optimise it). `journey.png` is the four views from the window side by side (`view_*.png`, and the forest again), `snowman.png` the avalanche's.
+- `assets/tv/` and `assets/phone/`: the Play screenshots (`holidayfireplace/store`), at the room's own size (a sixth of the TV's, a fifth of the phone's) and shown with their pixels sharp. `assets/gags/` are stills drawn by `js/room.js`. `assets/title.png` is the name as the store's pictures have it (`tools/store_art.py`'s `title`), `assets/og.png` the Play feature graphic.
+
+**When it's out on Google Play:** in `index.html` there's a comment over "Coming soon to Google Play" with the link to put in its place; the "Coming soon" in the bar and the "Not out yet" section go. On the hub, change the track's status to `<span class="status live">Released</span>` and add the Google Play link.
 
 ## Publishing
 

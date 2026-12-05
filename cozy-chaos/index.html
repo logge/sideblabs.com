@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cozy Chaos: Pixel Fireplace</title>
+  <meta name="description" content="Cozy Chaos is a cozy pixel-art fireplace for your TV and phone: a livestream of a cabin that nobody remembers is on. Mostly cozy.">
+  <meta name="theme-color" content="#120a07">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icon-64.png">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cozy Chaos: Pixel Fireplace">
+  <meta property="og:description" content="A cozy pixel-art fireplace for your TV and phone. Mostly cozy.">
+  <meta property="og:image" content="https://sideblabs.com/cozy-chaos/assets/og.png">
+  <meta property="og:url" content="https://sideblabs.com/cozy-chaos/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://sideblabs.com/cozy-chaos/">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<nav class="bar" aria-label="Cozy Chaos">
+  <a href="../"><span aria-hidden="true">&lt;</span> Side B Labs</a>
+  <span class="chip">Coming soon</span>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="tv">
+      <div class="screen">
+        <img class="pixel" src="assets/still.png" width="320" height="180" alt="A log cabin in pixel art: a stone fireplace with a fire burning and three stockings on the mantel, a Christmas tree with presents under it, an armchair, and snow falling outside the window. In the corner a red LIVE badge, a clock and a viewer count.">
+        <canvas class="room" width="320" height="180" hidden></canvas>
+        <canvas class="badge" width="128" height="9" hidden></canvas>
+      </div>
+    </div>
+
+    <div class="under">
+      <div class="name">
+        <h1><img class="pixel" src="assets/title.png" width="158" height="33" alt="Cozy Chaos: Pixel Fireplace"></h1>
+        <p class="tagline">A cozy pixel-art fireplace for your TV and phone. Mostly cozy.</p>
+      </div>
+      <div class="actions">
+        <button class="btn chaos" type="button" hidden>Press for chaos</button>
+        <!-- When it's out: <a class="btn live" href="https://play.google.com/store/apps/details?id=com.sideblabs.fireplace" rel="noopener">Get it on Google Play</a>,
+             and "Coming soon" in the bar at the top and the last section go. -->
+        <span class="btn soon" aria-disabled="true">Coming soon to Google Play</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="wrap about" id="about">
+    <div class="text">
+      <h2>A livestream nobody remembers is on</h2>
+      <p>Cozy Chaos is a fireplace for your TV. It's a log cabin in pixel art: snow falls past the window, the lights on the tree twinkle, and the fire lights up the whole room. On a phone it's a live wallpaper.</p>
+      <p>The idea is that somebody put a camera in the cabin and forgot about it. Most of the time it's just a nice fire. But leave it on, and every few minutes something happens in front of the camera.</p>
+      <p class="if-live">The fireplace at the top of this page is running live, the same way it does in the app. Wait a while, or press it.</p>
+    </div>
+    <div class="phone"><img class="pixel" src="assets/phone/calm.png" width="216" height="384" loading="lazy" alt="The fireplace as a phone's wallpaper: a taller picture of the same room, with a wreath on the chimney above the fire."></div>
+  </section>
+
+  <section class="wrap" id="chaos">
+    <h2>Things that have happened so far</h2>
+    <div class="gags">
+      <figure>
+        <img class="pixel" src="assets/tv/green.png" width="320" height="180" loading="lazy" alt="A man in a trench coat, a hat and sunglasses stands at the fireplace. The flames have turned green.">
+        <figcaption>A man in a trench coat comes by to burn a few things. And then a briefcase.</figcaption>
+      </figure>
+      <figure>
+        <img class="pixel" src="assets/gags/police.png" width="320" height="180" loading="lazy" alt="The room washed in red light from the window, and a searchlight's bright spot on the Christmas tree.">
+        <figcaption>Police lights wash over the walls, and a helicopter's searchlight sweeps the room.</figcaption>
+      </figure>
+      <figure>
+        <img class="pixel" src="assets/gags/moving.png" width="320" height="180" loading="lazy" alt="The same room, but outside the window there's open sea, with a whale's tail above the waves.">
+        <figcaption>The whole house gets up and goes for a walk.</figcaption>
+      </figure>
+      <figure>
+        <img class="pixel" src="assets/gags/walkout.png" width="320" height="180" loading="lazy" alt="The fireplace is dark and the room is cold and blue. A small flame with eyes and legs is walking across the floor.">
+        <figcaption>The fire gets bored and leaves.</figcaption>
+      </figure>
+      <figure>
+        <img class="pixel" src="assets/tv/snowman.png" width="320" height="180" loading="lazy" alt="The fire is out. A heap of snow fills the fireplace, with a smiling snowman standing in it.">
+        <figcaption>An avalanche comes down the chimney.</figcaption>
+      </figure>
+      <figure>
+        <img class="pixel" src="assets/gags/nosignal.png" width="320" height="180" loading="lazy" alt="A TV test card: colour bars, and the words NO SIGNAL.">
+        <figcaption>The signal drops.</figcaption>
+      </figure>
+    </div>
+    <p class="after">Every time something happens, the viewer count jumps. This is an early version, and I'm adding more.</p>
+  </section>
+
+  <section class="wrap" id="where">
+    <h2>On the TV and on the phone</h2>
+    <div class="where">
+      <div class="shots">
+        <div class="set"><img class="pixel" src="assets/tv/caught.png" width="320" height="180" loading="lazy" alt="On a TV: the man in the trench coat sits on his briefcase in the fireplace, facing the camera."></div>
+        <div class="phone"><img class="pixel" src="assets/phone/green.png" width="216" height="384" loading="lazy" alt="On a phone: the man in the trench coat at the fireplace, the flames green."></div>
+        <div class="phone"><img class="pixel" src="assets/phone/snowman.png" width="216" height="384" loading="lazy" alt="On a phone: the snowman in the fireplace."></div>
+      </div>
+      <dl class="facts">
+        <div>
+          <dt>On Android TV</dt>
+          <dd>An app that fills the screen, and a screensaver on the TVs that let you choose one. Something happens every few minutes. Press OK on the remote if you can't wait.</dd>
+        </div>
+        <div>
+          <dt>On a phone</dt>
+          <dd>A live wallpaper behind your apps. The phone gets a taller picture of the same room, and things happen a bit more often there, since you only see it for a few seconds at a time.</dd>
+        </div>
+        <div>
+          <dt>Sharp pixels</dt>
+          <dd>The picture is scaled up by whole numbers, so every pixel stays square, from a phone to a 4K TV.</dd>
+        </div>
+        <div>
+          <dt>Nothing else</dt>
+          <dd>No ads, no accounts, and nothing collected about you. The app doesn't use the internet and asks for no permissions at all. The <a href="privacy/">privacy policy</a> is short.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap status" id="status">
+    <h2>Not out yet</h2>
+    <p>The first version is going into a closed test on Google Play, for Android TV and for phones. If you'd like to try it early and tell me which bits made you laugh, write to me.</p>
+    <p class="actions">
+      <a class="btn" href="../#contact">Write to me</a>
+      <a class="btn quiet" href="privacy/">Privacy policy</a>
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="More">
+      <a href="../">Side B Labs</a>
+      <a href="privacy/">Privacy policy</a>
+      <a href="../#contact">Contact</a>
+    </nav>
+    <span>© 2026 Peter Logarn</span>
+  </div>
+</footer>
+
+<script src="js/room.js" defer></script>
+<script src="js/site.js" defer></script>
+</body>
+</html>

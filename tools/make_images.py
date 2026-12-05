@@ -71,7 +71,7 @@ def cassette(scale):
     d.text((74 * k, 75 * k), "B", font=heavy(36 * k), fill=LABEL, anchor="mm")
     d.text((116 * k, 71 * k), "SIDE B LABS", font=heavy(33 * k), fill=INK, anchor="ls")
     d.line((116 * k, 84 * k, 546 * k, 84 * k), fill="#a59f92", width=k)
-    d.text((116 * k, 108 * k), "independent software · 9 tracks", font=pixel(19 * k), fill=INK, anchor="ls")
+    d.text((116 * k, 108 * k), "independent software · 10 tracks", font=pixel(19 * k), fill=INK, anchor="ls")
     d.line((116 * k, 118 * k, 546 * k, 118 * k), fill="#a59f92", width=k)
     d.text((546 * k, 252 * k), "WRITTEN & PRODUCED BY P. LOGARN", font=pixel(13 * k), fill=INK, anchor="rs")
     box(150, 128, 300, 100, 12, fill=DARK, outline=INK, width=3 * k)
