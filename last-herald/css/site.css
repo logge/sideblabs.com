@@ -205,6 +205,14 @@ dialog.filmbox::backdrop { background: rgba(3, 4, 10, 0.92); }
 .feature h3::before { content: '▸ '; color: var(--gold); }
 .feature p { color: var(--muted); margin: 0; font-size: 16px; }
 
+/* ---- The walkthrough: the story's layout, its button left, and the top of the text file as it is in the file (77 characters wide, so the letters are as big as fit) ---- */
+.guide .stores { justify-content: flex-start; margin-top: 26px; }
+a.textfile { display: block; container-type: inline-size; overflow: hidden; padding: 18px 0 8px; color: var(--gold); text-decoration: none; transition: transform 0.12s, border-color 0.12s; }
+a.textfile:hover, a.textfile:focus-visible { transform: translate(-2px, -2px); border-color: var(--gold); outline: none; }
+.textfile pre { width: fit-content; margin: 0 auto; font: 400 9px/1.25 Consolas, Menlo, 'Courier New', monospace; font-size: calc(100cqw / 49); }
+.textfile i { font-style: normal; color: var(--dim); }
+.textfile b { font-weight: 400; color: var(--ink); }
+
 /* ---- The end of the page ---- */
 footer { border-top: 1px solid var(--line); padding: 36px 0 44px; color: var(--dim); font-size: 15px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 26px; align-items: center; justify-content: space-between; }
@@ -245,6 +253,6 @@ footer a { color: var(--muted); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .btn, .gallery button { transition: none; }
+  .btn, .gallery button, a.textfile { transition: none; }
   .kid .sprite { animation: none; background-position-x: calc(var(--wide) * var(--k) * -1 * var(--still)); } /* standing still, in the frame --still: the one that shows what they do */
 }

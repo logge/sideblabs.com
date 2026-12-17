@@ -1,0 +1,713 @@
+=============================================================================
+      .            *                    .                  *         .
+
+   _____ _             _              _      _   _                _     _
+  |_   _| |__   ___   | |    __ _ ___| |_   | | | | ___ _ __ __ _| | __| |
+    | | | '_ \ / _ \  | |   / _` / __| __|  | |_| |/ _ \ '__/ _` | |/ _` |
+    | | | | | |  __/  | |__| (_| \__ \ |_   |  _  |  __/ | | (_| | | (_| |
+    |_| |_| |_|\___|  |_____\__,_|___/\__|  |_| |_|\___|_|  \__,_|_|\__,_|
+
+   *          .                 .                *              .
+=============================================================================
+
+                                 Walkthrough
+                        for version 1.0.7 and later
+
+=============================================================================
+
+  This guide contains spoilers for the whole game.
+
+=============================================================================
+                              TABLE OF CONTENTS
+=============================================================================
+
+   1. Introduction ............................................... [INTR]
+   2. Version History ............................................ [VERS]
+   3. Controls ................................................... [CTRL]
+   4. Characters ................................................. [CAST]
+   5. Tips ....................................................... [TIPS]
+   6. Walkthrough
+        Act 1: The Singing Hill .................................. [ACT1]
+        Act 2: The Long Fall ..................................... [ACT2]
+        Act 3: The Glass Shore ................................... [ACT3]
+        Act 4: Homecoming ........................................ [ACT4]
+   7. Items ...................................................... [ITEM]
+   8. Extras ..................................................... [XTRA]
+   9. FAQ ........................................................ [FAQS]
+  10. Legal ...................................................... [LEGL]
+
+  Search for a code (for example [ACT3] or [4.9]) to jump to it.
+
+
+=============================================================================
+1. INTRODUCTION                                                       [INTR]
+=============================================================================
+
+The Last Herald is a point-and-click adventure in four acts. You play three
+children from Granvik, Sweden, in 1987: Sofia, Danny and Benjamin. In Act 4
+you also play Gina, for a short while.
+
+You cannot die, and you cannot get stuck. In the dangerous scenes, a failure
+sends you back to the start of that scene.
+
+This guide follows the English text.
+
+
+=============================================================================
+2. VERSION HISTORY                                                    [VERS]
+=============================================================================
+
+  1.0   16 Dec 2026   First version.
+  1.1   17 Dec 2026   Shortened.
+
+
+=============================================================================
+3. CONTROLS                                                           [CTRL]
+=============================================================================
+
+  Walk ............ Click the ground or an exit.
+  Hurry ........... Double-click the ground or an exit.
+  Verb coin ....... Click a thing or person: LOOK, USE, TALK.
+  Look ............ Right-click a thing.
+  Inventory ....... The bag, bottom right (I). USE an item to hold it, then
+                    click a thing, another item, or a kid's portrait (to
+                    give it). On a touch screen, drag the item instead.
+  Switch kids ..... Portraits, top left (1, 2, 3).
+  Skip a line ..... Space or full stop.
+  Cancel .......... Escape.
+  Hint ............ Notebook button, bottom left (H).
+  Menu ............ Top right: sound, brightness, language, save, load.
+
+
+=============================================================================
+4. CHARACTERS                                                         [CAST]
+=============================================================================
+
+  Sofia ........ 13. Reads, works things out, carries the notebook.
+  Danny ........ 12. Climbs, lifts, fixes, ties knots.
+  Benjamin ..... 9. Sofia's brother. Fits through small gaps.
+  Mamma ........ Sofia and Benjamin's mother.
+  Majken ....... Runs the kiosk on the square.
+  Holm ......... Old man in Svartskogen. Laika guards his gate.
+  Chet ......... The ship's mind.
+  Humle ........ A small gardener drone (Act 2 and 3).
+  Custodian .... A gardener robot on Anthar (Act 3).
+  Nheva ........ The ship's pilot, long dead (Act 3).
+  Gina ......... Leads what's left of Granvik in 2091 (Act 4).
+  Linus ........ Gina's little brother (Act 4).
+  Christian .... A grumbling former nurse (Act 4).
+  Birger ....... A deaf old man with an accordion (Act 4).
+
+
+=============================================================================
+5. TIPS                                                               [TIPS]
+=============================================================================
+
+- Some actions only work for one kid. Switch kids and try again.
+
+- To use a page of Sofia's notebook, USE the notebook on the thing, turn to
+  the page with the arrows, and press "Use this page".
+
+- The hint button gives a vague hint first and an exact one on the second
+  press. The number of hints used is shown in the credits.
+
+- In Acts 2 and 3, talking to Chet also gives a hint.
+
+
+=============================================================================
+6. WALKTHROUGH
+=============================================================================
+
+Items are in CAPITALS. "Use X on Y": USE X in the bag, then click Y.
+
+
+=============================================================================
+   ACT 1: THE SINGING HILL                                            [ACT1]
+=============================================================================
+
+-----------------------------------------------------------------------------
+[1.1] Granvik
+-----------------------------------------------------------------------------
+
+ 1. Attic: take the COMPASS from the windowsill. Go downstairs.
+
+ 2. Go through the kitchen to the back garden. As Sofia, use the washing on
+    the line. Mamma goes to iron in the hall.
+
+ 3. Kitchen: take KÖTTBULLAR from the pot.
+
+ 4. Back garden: take the washing line (ROPE).
+
+ 5. Mamma won't let the rope out of the front door. Go up to the attic and
+    use the window (or the ROPE on it). Sofia's things drop into the hedge.
+
+ 6. Leave by the front door. In the front yard, Benjamin has found the
+    backpack. Let him come along. He joins, with his WALKMAN.
+
+    If you take the rope back into the house, it is left under the hedge. Use
+    the hedge to take it again.
+
+ 7. Front yard: take the PLIERS from the toolbox in the garage.
+
+ 8. Go to the square, then up the lane by the library to Tallbacken. Give the
+    PLIERS to Danny, or use them on his BMX. Danny joins, with WALKIE-TALKIES
+    and WINTER GLOVES.
+
+ 9. Square: ask Majken at the kiosk for batteries. She has none to sell, but
+    will trade the ones in her radio for news.
+
+10. Tallbacken: look at the woman doing yoga in the lit window.
+
+11. Kiosk: tell Majken you have news. You get BATTERIES.
+
+12. Use the BATTERIES on the FLASHLIGHT. One kid must hold both.
+
+13. Take the road out of town, at the far right of the square. You need
+    Danny, Benjamin, a working flashlight and the köttbullar.
+
+-----------------------------------------------------------------------------
+[1.2] Svartskogen
+-----------------------------------------------------------------------------
+
+14. On the logging road, take the trail with the HOLM sign.
+
+15. Holm's yard: use the sauna (knock). Use the COMPASS on Holm. This can
+    also be done later.
+
+16. Give the KÖTTBULLAR to Benjamin. As Benjamin, use them on Laika. The gate
+    opens.
+
+17. Go up to the Singing Hill. Give the ROPE to Danny. As Danny, use it on
+    the cave.
+
+18. Use the cave to climb down.
+
+-----------------------------------------------------------------------------
+[1.3] The cave
+-----------------------------------------------------------------------------
+
+19. The flashlight dies. As Sofia, talk to Benjamin and ask for his
+    batteries. Choose "I'll give them back. I promise.", then promise on your
+    telescope. You get the WALKMAN BATTERIES.
+
+20. Use the WALKMAN BATTERIES on the FLASHLIGHT.
+
+21. Look at the paintings on the wall. Sofia copies the four marks into her
+    notebook.
+
+22. Walk to the right end. Look at the hand in the wall: wrong shape, and no
+    power.
+
+There are now two tracks. Do them in either order.
+
+The hand:
+
+23. Give the FLASHLIGHT to Benjamin. As Benjamin, use the crack. In the
+    niche, look at the skeleton's hand (four fingers). Go back out.
+
+24. As Danny, use the WINTER GLOVES on the hand in the wall. You get the
+    FOUR-FINGERED GLOVE.
+
+The power:
+
+25. As Danny, use the rope to climb out. He goes alone.
+
+26. Go to Holm's yard. If you haven't yet, use the sauna and use the COMPASS
+    on Holm. Then talk to Holm and tell him you found a door in the hill.
+    Danny gets the CAR BATTERY. Only he can carry it.
+
+27. Go back to the Singing Hill. Use the CAR BATTERY on the cave. Danny
+    lowers it and climbs down.
+
+28. As Danny, pick up the battery and use it on the hand in the wall.
+
+29. As Sofia or Benjamin, use the battery. Choose "Red to the sun."
+
+Then:
+
+30. As Danny, use the FOUR-FINGERED GLOVE on the hand in the wall. Go in.
+
+-----------------------------------------------------------------------------
+[1.4] The ship
+-----------------------------------------------------------------------------
+
+31. Rib hall: use the lever at the left end. It springs back. There is a
+    second lever at the right end.
+
+32. As Danny, give the WALKIE-TALKIES to Sofia.
+
+33. As Sofia, use the left lever. Switch to Danny, walk to the right end and
+    use the other lever. The lights come on.
+
+34. Play the four pipes over the round door. Counting from the left, use the
+    2nd, 1st, 4th and 3rd. (The four marks: tall, short, tallish, shortish.)
+
+35. Go through the round door. As Benjamin, use the WALKMAN on the crystal.
+
+End of Act 1.
+
+
+=============================================================================
+   ACT 2: THE LONG FALL                                               [ACT2]
+=============================================================================
+
+Three repairs, in any order. The doors are in the rib hall: green (garden
+deck), white (the eye), blue (airlock).
+
+-----------------------------------------------------------------------------
+[2.1] The garden deck
+-----------------------------------------------------------------------------
+
+ 1. As Benjamin, talk to the blinking lights.
+
+ 2. As Benjamin, use the trellis. He frees a drone at the top (Humle), which
+    then follows him.
+
+ 3. Pick the GLOWING FLOWER in the beds by the trellis.
+
+ 4. Use the GLOWING FLOWER on the air vent at the far end. Walk Benjamin,
+    with Humle, to the vent.
+
+ 5. Pull the loose runner by the door. You get the VINE.
+
+-----------------------------------------------------------------------------
+[2.2] The eye
+-----------------------------------------------------------------------------
+
+ 1. Use the lever by the window. The shield closes over the sun.
+
+ 2. As Sofia, use the NOTEBOOK on the star map. Use the star chart page.
+
+ 3. Turn the ring of glyphs until the whale lies on Karlavagnen (eight clicks
+    from the start).
+
+-----------------------------------------------------------------------------
+[2.3] The airlock and the hull
+-----------------------------------------------------------------------------
+
+ 1. As Danny, use the middle space suit. It is too big.
+
+ 2. As Danny, use the VINE on the suit.
+
+ 3. Danny needs one walkie-talkie and the FOUR-FINGERED GLOVE. Another kid
+    keeps the other walkie-talkie.
+
+ 4. As Danny, use the outer hatch.
+
+ 5. Switch to the kid with the other walkie-talkie. Go to the eye and use the
+    hull map.
+
+ 6. As Danny, walk past the fin and use the FOUR-FINGERED GLOVE on the hole.
+
+ 7. As Danny, go back in through the hatch.
+
+-----------------------------------------------------------------------------
+[2.4] The crew deck
+-----------------------------------------------------------------------------
+
+ 1. Bring all three kids to the heart chamber. Use the platform in the well.
+
+ 2. Use the console in front of the empty pod.
+
+End of Act 2.
+
+
+=============================================================================
+   ACT 3: THE GLASS SHORE                                             [ACT3]
+=============================================================================
+
+-----------------------------------------------------------------------------
+[3.1] Aboard
+-----------------------------------------------------------------------------
+
+ 1. Heart chamber: use a WALKIE-TALKIE on the crystal. Keep the other one.
+
+ 2. Airlock: use the fabricator as Sofia, then as Danny. If Danny moves, try
+    again.
+
+ 3. As Benjamin, talk to Humle. Then use the fabricator as Benjamin.
+
+ 4. Use the outer hatch.
+
+The garden and the city can be done in either order.
+
+-----------------------------------------------------------------------------
+[3.2] The garden
+-----------------------------------------------------------------------------
+
+ 1. On the shore, take the steps up the dune to the glass dome.
+
+ 2. Use the visitors' book as each of the three kids.
+
+ 3. Talk to the Custodian.
+
+ 4. As Benjamin, use the plant. You get the CUSTODIAN'S KEY.
+
+-----------------------------------------------------------------------------
+[3.3] The city
+-----------------------------------------------------------------------------
+
+ 1. Go left along the shore and through the gate.
+
+ 2. As Danny, use the VINE on the glass bridge.
+
+ 3. As Danny, push the pane of glass over the gap.
+
+ 4. Pick up the SPIRE RIB in the road.
+
+ 5. As Danny, use the SPIRE RIB on the slab. Another kid must be there.
+
+ 6. Go up the steps into the archive.
+
+-----------------------------------------------------------------------------
+[3.4] The archive
+-----------------------------------------------------------------------------
+
+ 1. As Sofia, with a walkie-talkie in the room, use the NOTEBOOK on each of
+    the three murals. She learns the words Anthar, the Hush and Herald.
+
+ 2. Pick up the CRYSTAL ORB from the floor.
+
+ 3. With Sofia there, use the CRYSTAL ORB on the shaft of light. She learns
+    the word for "away".
+
+ 4. As Benjamin, use the gap under the door. He pulls a lever on the other
+    side.
+
+ 5. Set the dials, left to right: Herald, Anthar upside down, the Hush.
+
+-----------------------------------------------------------------------------
+[3.5] The Heralds' hall
+-----------------------------------------------------------------------------
+
+ 1. As Sofia, use the NOTEBOOK on the panels. Use the page with the four
+    marks. She finds Nheva.
+
+ 2. With a walkie-talkie in the hall, use Nheva's panel.
+
+-----------------------------------------------------------------------------
+[3.6] The vault
+-----------------------------------------------------------------------------
+
+ 1. With all three kids in the archive, use the CUSTODIAN'S KEY on the hatch
+    in the floor.
+
+ 2. As Danny, use the SPIRE RIB on the frost on the Chord.
+
+ 3. Pick up THE CHORD.
+
+-----------------------------------------------------------------------------
+[3.7] The run
+-----------------------------------------------------------------------------
+
+The frost follows you. If it catches you, the room starts again.
+
+ 1. Use the stair.
+
+ 2. Landing: take the left doorway (Herald, the whale glyph). The right one
+    (the Hush) is wrong.
+
+ 3. Archive: as Benjamin, crawl under the fallen slab and kick the bar away.
+
+ 4. As Danny, use the SPIRE RIB on the slab.
+
+ 5. Go out through the arch.
+
+ 6. City: as Danny, use the VINE on the glass bridge.
+
+ 7. Run left to the shore.
+
+-----------------------------------------------------------------------------
+[3.8] The sea gate
+-----------------------------------------------------------------------------
+
+ 1. As Benjamin, talk to the Custodian. You get the SEED.
+
+ 2. As Benjamin, talk to Humle at the foot of the garden steps. Let him stay.
+
+ 3. Click the Herald by the ramp.
+
+End of Act 3.
+
+
+=============================================================================
+   ACT 4: HOMECOMING                                                  [ACT4]
+=============================================================================
+
+-----------------------------------------------------------------------------
+[4.1] The last stand (as Gina)
+-----------------------------------------------------------------------------
+
+ 1. Talk to Linus by the boulder.
+
+ 2. Talk to Christian. You get the TOOTHBRUSH.
+
+ 3. Use the TOOTHBRUSH on the SLINGSHOT. You get the LOADED SLINGSHOT.
+
+ 4. Use the LOADED SLINGSHOT on the tarn.
+
+ 5. Talk to Birger. You get the BREAKER HANDLE.
+
+ 6. Use the BREAKER HANDLE on the switch box by the bell tower.
+
+ 7. Take the AXE from the chopping block by the bell tower.
+
+ 8. Use the AXE on the timber above the road.
+
+-----------------------------------------------------------------------------
+[4.2] Out of the ship
+-----------------------------------------------------------------------------
+
+ 1. Go out through the rib hall, the blue door, the airlock and the outer
+    hatch.
+
+ 2. Use the WALKIE-TALKIE on Svartskogen (the trees).
+
+ 3. Take the path up the hill, at the right of the field.
+
+-----------------------------------------------------------------------------
+[4.3] The church and the square
+-----------------------------------------------------------------------------
+
+ 1. In the church, talk to Gina.
+
+ 2. You go down to the square. Take the street at the far left.
+
+-----------------------------------------------------------------------------
+[4.4] The Lind house
+-----------------------------------------------------------------------------
+
+ 1. Go in at the front door.
+
+ 2. Use the cupboard under the stairs. It is locked.
+
+ 3. As Sofia or Benjamin, use Mormor's clock. You get THE CUPBOARD KEY.
+
+ 4. Use THE CUPBOARD KEY on the cupboard.
+
+ 5. As Benjamin, use MAMMA'S TAPE on the WALKMAN.
+
+ 6. As Danny, go out to the porch and talk to Benjamin.
+
+-----------------------------------------------------------------------------
+[4.5] The plan
+-----------------------------------------------------------------------------
+
+ 1. Use the box in the hall. You get DANNY'S BOOMBOX.
+
+ 2. As Benjamin, use the WALKMAN by itself. He winds the tape to the right
+    place.
+
+ 3. Go back to the church, through the square.
+
+ 4. As Danny, use the bicycles. He fixes the chain.
+
+ 5. Talk to Birger about the bicycle.
+
+ 6. On the hill, as Gina, use the bell tower.
+
+ 7. Take the path down at the left of the hill, into the field. Use the
+    hatch.
+
+ 8. Go to the heart chamber. Talk to the crystal and ask for one minute.
+
+-----------------------------------------------------------------------------
+[4.6] The batteries
+-----------------------------------------------------------------------------
+
+ 1. In the church, as Benjamin, use the WALKMAN on DANNY'S BOOMBOX.
+
+ 2. Talk to Linus or Birger about batteries.
+
+ 3. As Benjamin, talk to Gina. You get GINA'S BATTERIES.
+
+-----------------------------------------------------------------------------
+[4.7] Supplies
+-----------------------------------------------------------------------------
+
+ 1. Use the altar. You get the OIL LAMP.
+
+ 2. Use the crates in the side aisle. You get the CRANK LIGHT.
+
+ 3. As Sofia, use the drawing on the floor. She copies Gina's map.
+
+ 4. Leave by the church door.
+
+Do not put GINA'S BATTERIES in the boombox, or give them to whoever carries
+it, before the heart of the hive.
+
+-----------------------------------------------------------------------------
+[4.8] The river and the frost line
+-----------------------------------------------------------------------------
+
+ 1. As Danny, use the VINE on the bridge post.
+
+ 2. As Benjamin, walk to the blue car from the snow side, and use it. Nobody
+    may stand between the Dowser and the car.
+
+ 3. Go in at the loading bay.
+
+-----------------------------------------------------------------------------
+[4.9] The hive
+-----------------------------------------------------------------------------
+
+ 1. As Sofia, use the NOTEBOOK on one of the ways. Use the page with Gina's
+    map.
+
+ 2. As Benjamin, use the crack.
+
+ 3. As Benjamin, use the slab.
+
+ 4. As Danny, use the blade. Walk Sofia and Benjamin under it, one at a time.
+    Do not move Danny.
+
+ 5. As Sofia or Benjamin, from the far side, use the blade. Danny comes
+    under.
+
+ 6. Use the way on, at the right.
+
+ 7. Use the CRANK LIGHT on the side way.
+
+ 8. Use the way down, at the right.
+
+-----------------------------------------------------------------------------
+[4.10] The heart of the hive
+-----------------------------------------------------------------------------
+
+ 1. Use the end of the causeway.
+
+ 2. As Sofia, give GINA'S BATTERIES to Benjamin.
+
+ 3. As Benjamin, use DANNY'S BOOMBOX.
+
+-----------------------------------------------------------------------------
+[4.11] The porch light
+-----------------------------------------------------------------------------
+
+ 1. Go inside and use the box in the hall. You get PAPPA'S BULB.
+
+ 2. As Benjamin, use PAPPA'S BULB on the porch light.
+
+ 3. As Benjamin, use the SEED on the bed by the steps.
+
+-----------------------------------------------------------------------------
+[4.12] Waking Chet
+-----------------------------------------------------------------------------
+
+ 1. Go in at the hatch, through the airlock and the rib hall, to the heart
+    chamber.
+
+ 2. As Benjamin, talk to Danny. Benjamin gets the tape and the batteries
+    back.
+
+ 3. As Benjamin, use the WALKMAN on the crystal.
+
+ 4. Talk to the crystal. The ending follows.
+
+End of the game.
+
+
+=============================================================================
+7. ITEMS                                                              [ITEM]
+=============================================================================
+
+ACT 1
+
+  COMPASS ............. Attic windowsill. Used on Holm.
+  FLASHLIGHT .......... Sofia has it. Needs batteries; given to Benjamin
+                        for the niche.
+  NOTEBOOK ............ Sofia has it. Pages used in Acts 2, 3 and 4.
+  KÖTTBULLAR .......... Kitchen pot. Used on Laika.
+  ROPE ................ Back garden, after the washing. Used on the cave.
+  PLIERS .............. Garage toolbox. Danny's BMX.
+  BATTERIES ........... From Majken. Flashlight.
+  WALKIE-TALKIES ...... Danny has them. Levers, hull, Chet, bait.
+  WINTER GLOVES ....... Danny has them. Hand in the wall.
+  FOUR-FINGERED GLOVE . Hand in the wall; hole in the hull.
+  WALKMAN ............. Benjamin has it. The crystal (twice); the boombox.
+  WALKMAN BATTERIES ... From Benjamin. Flashlight.
+  CAR BATTERY ......... From Holm. Hand in the wall.
+
+ACT 2
+
+  VINE ................ Garden deck door. Danny's suit; the glass bridge;
+                        the bridge post in Act 4.
+  GLOWING FLOWER ...... Garden deck. Air vent.
+
+ACT 3
+
+  CUSTODIAN'S KEY ..... From the Custodian. Hatch in the archive floor.
+  SPIRE RIB ........... City road. Slab (twice); frost on the Chord.
+  CRYSTAL ORB ......... Archive floor. Shaft of light.
+  THE CHORD ........... Vault. Recorded in Act 4.
+  SEED ................ From the Custodian. Bed by the porch steps.
+
+ACT 4
+
+  TOOTHBRUSH .......... From Christian. Slingshot.
+  SLINGSHOT ........... Gina has it. Toothbrush.
+  LOADED SLINGSHOT .... Tarn.
+  BREAKER HANDLE ...... From Birger. Switch box.
+  AXE ................. Chopping block. Timber.
+  THE CUPBOARD KEY .... Mormor's clock. Cupboard under the stairs.
+  MAMMA'S TAPE ........ Box under the stairs. Walkman.
+  DANNY'S BOOMBOX ..... Box under the stairs. Recording; the heart.
+  GINA'S BATTERIES .... From Gina. Boombox, at the heart only.
+  OIL LAMP ............ Church altar. Light in the hive.
+  CRANK LIGHT ......... Church crates. Side way in the hive.
+  PAPPA'S BULB ........ Box in the hall. Porch light.
+
+
+=============================================================================
+8. EXTRAS                                                             [XTRA]
+=============================================================================
+
+Not needed to finish the game.
+
+  - Act 1: with the rope, try other ways out of the house (the garden fence,
+    the living room window, a coat pocket, the cupboard, the hall mirror, the
+    phone).
+  - Act 1: let Danny connect the cables.
+  - Act 1: talk to the pipes as Danny.
+  - Any time: look at one kid while playing another. The lines change as the
+    story goes on.
+  - Act 3: use the WALKMAN on the Custodian, after signing his book.
+  - Act 3: with a walkie-talkie in the Heralds' hall, use the other panels.
+  - Act 4: after waking Chet, go up to the church hill and ring the bell as
+    Benjamin.
+  - Easter egg: in the final scene on the porch, click Christian ten or more
+    times while the Herald leaves. Watch to the very end.
+
+
+=============================================================================
+9. FAQ                                                                [FAQS]
+=============================================================================
+
+Q: The kids won't leave town.
+A: You need Danny, Benjamin, a working flashlight and the köttbullar. [1.1]
+
+Q: Holm won't give me the battery.
+A: Knock on the sauna, show him the compass, then tell him about the door.
+   [1.3]
+
+Q: The ring in the eye won't turn.
+A: Close the shield and mark Karlavagnen with the notebook first. [2.2]
+
+Q: Danny won't go out on the hull.
+A: He needs the suit tied with the vine, a walkie-talkie, the glove, and
+   someone inside with the other walkie-talkie. [2.3]
+
+Q: The archive dials won't turn.
+A: Benjamin must pull the lever behind the door first. [3.4]
+
+Q: The tape in the church plays slow.
+A: The Walkman's batteries are weak. Get Gina's. [4.6]
+
+
+=============================================================================
+10. LEGAL                                                             [LEGL]
+=============================================================================
+
+This guide may be copied and shared, unchanged and free of charge.
+
+                                  END OF FILE
