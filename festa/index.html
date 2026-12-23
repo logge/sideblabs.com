@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" class="busy">
+<head>
+<meta charset="utf-8">
+<title>A present</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="Careful, it rattles.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1026">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A present for you">
+<meta property="og:description" content="Careful, it rattles.">
+<meta property="og:image" content="https://sideblabs.com/festa/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAmCAYAAACoPemuAAADSklEQVR4nO1YTWgTQRR+a2MJqf05qNSKjUWoGsFKRRCr1KKilRT8A3sQ9OAPgrXgxZM9KBWKFyUXQQ89aPFQL66ntkIF04pBGhSplKIJpZtqS7U13f6YduXN7tTJ7sxmg4mI5IPl7eTtzHzz9ntvZgOQQw455JB9+KuPa9ka25Vy8rpLGix8hMXZcciDzUk+ubUeGq7FtbnxL9Az8U6ykJ2METMXV5f9GSGGpOSuZgAlAOpgEDxaveUZua4EoqEZOA/bNXf5JkL2t7ObmGholPjxfmV5AvKK9wEuFvE8+JJLWEpJCgDUF43g0a7wH5S7ycQI781zXD8lh1hzKw6eA0/IYhGHj/VD10DYwmOFiBhZEUbKjhQDLilEwyHdv2s9sb0XlsiY+AbwajulQG1lheac2Og8QNsEeJ4l64oXrQ9j0/p9SzuIQCNGydFxg6F5mIovOdOYf+NuTT66gQxGVyoiFPyR0CfoeE/sxZZ2Sx9KiiyAARLsK5Rgatap+CuqAO41gxfviRYGyM/qYFAfUF4ihGoKXeTaVlpkIWImQcgbi8A+bAQdi99fU6vJHT6AsqZkhxLQf6NZiq8DNYQCN9vrq/kzMv2PnPgOEZcLRqY/ORR//hYrKToooqxJTwgRKUPw7PPL1sjGobdjxCYSfAqSXZmwRc8re//BvWKfEoDwo6dwtdUNw5APMXVYcl5gjZUJIU/Y+30D/KgbwGwEcAv9LlH9yggU/jg0icbcLohNWqNlX8dMg5ht1MgqkRX1oxZR4F4UzmthW1/t0zpvp9zbYfzGKlu/t7NKz9ytNRaL+sJX+fBNCYSVqPO9EsnF4z/htO+rcGKld50tsbL9+slChL4hCfpjxfD5WxrE2FrGhj6diOFmjSWhcmfpcmmguPN4AUYiRcKMdKQxBIafZ73G1iOyO86cJBbJ4UXbeypTny9TEmO1wbZZEuyeStuixTiFo6ykZNg2m4WUDNs2Py+SxB9FjBc5ryBStC2KdMaIiVYeFUSKrWO8SGeMWCY0pqZJ6v/RWDql4q9kZSb3SqfIaUw1RYwceQTbkeOIZUNjBTZHnn9aY5LIgV/Hd8/OCDsq99cmtc2fcHi64AFPGpcfeOB1JGL7J8svvGNeCPKUWgUAAAAASUVORK5CYII=">
+<link rel="apple-touch-icon" href="present.png">
+<style>
+/* the sky, the ground and the present are where the game's own loading page has them, so nothing jumps when it opens */
+:root{--k:1;--g:3;color-scheme:dark}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{height:100%;background:#0b1026}
+body{min-height:100%;font:600 17px/1.45 ui-rounded,"SF Pro Rounded","Trebuchet MS","Segoe UI",system-ui,sans-serif;color:#fff6e0;text-align:center}
+#sky{position:fixed;inset:0;overflow:hidden;background:linear-gradient(#0b0c33,#2c1d72 58%,#8c4099 82%,#c86a9c)}
+#ground{position:absolute;left:-6%;right:-6%;bottom:-6px;height:calc(var(--k)*74px);border-radius:50% 50% 0 0/calc(var(--k)*20px);background:linear-gradient(#fff,#d5e0ff 30%,#7c90dc);box-shadow:0 0 calc(var(--k)*30px) #cfd8ff66}
+#gift{position:absolute;left:50%;bottom:calc(var(--k)*52px);width:calc(var(--g)*38px);height:calc(var(--g)*38px);margin-left:calc(var(--g)*-19px);transform-origin:50% 100%;background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACYAAAAmCAYAAACoPemuAAADSklEQVR4nO1YTWgTQRR+a2MJqf05qNSKjUWoGsFKRRCr1KKilRT8A3sQ9OAPgrXgxZM9KBWKFyUXQQ89aPFQL66ntkIF04pBGhSplKIJpZtqS7U13f6YduXN7tTJ7sxmg4mI5IPl7eTtzHzz9ntvZgOQQw455JB9+KuPa9ka25Vy8rpLGix8hMXZcciDzUk+ubUeGq7FtbnxL9Az8U6ykJ2METMXV5f9GSGGpOSuZgAlAOpgEDxaveUZua4EoqEZOA/bNXf5JkL2t7ObmGholPjxfmV5AvKK9wEuFvE8+JJLWEpJCgDUF43g0a7wH5S7ycQI781zXD8lh1hzKw6eA0/IYhGHj/VD10DYwmOFiBhZEUbKjhQDLilEwyHdv2s9sb0XlsiY+AbwajulQG1lheac2Og8QNsEeJ4l64oXrQ9j0/p9SzuIQCNGydFxg6F5mIovOdOYf+NuTT66gQxGVyoiFPyR0CfoeE/sxZZ2Sx9KiiyAARLsK5Rgatap+CuqAO41gxfviRYGyM/qYFAfUF4ihGoKXeTaVlpkIWImQcgbi8A+bAQdi99fU6vJHT6AsqZkhxLQf6NZiq8DNYQCN9vrq/kzMv2PnPgOEZcLRqY/ORR//hYrKToooqxJTwgRKUPw7PPL1sjGobdjxCYSfAqSXZmwRc8re//BvWKfEoDwo6dwtdUNw5APMXVYcl5gjZUJIU/Y+30D/KgbwGwEcAv9LlH9yggU/jg0icbcLohNWqNlX8dMg5ht1MgqkRX1oxZR4F4UzmthW1/t0zpvp9zbYfzGKlu/t7NKz9ytNRaL+sJX+fBNCYSVqPO9EsnF4z/htO+rcGKld50tsbL9+slChL4hCfpjxfD5WxrE2FrGhj6diOFmjSWhcmfpcmmguPN4AUYiRcKMdKQxBIafZ73G1iOyO86cJBbJ4UXbeypTny9TEmO1wbZZEuyeStuixTiFo6ykZNg2m4WUDNs2Py+SxB9FjBc5ryBStC2KdMaIiVYeFUSKrWO8SGeMWCY0pqZJ6v/RWDql4q9kZSb3SqfIaUw1RYwceQTbkeOIZUNjBTZHnn9aY5LIgV/Hd8/OCDsq99cmtc2fcHi64AFPGpcfeOB1JGL7J8svvGNeCPKUWgUAAAAASUVORK5CYII=) 0 0/100% 100%;image-rendering:pixelated}
+.busy #gift{animation:shake 1.5s ease-in-out infinite}
+.no #gift{animation:shake .5s ease-in-out 1}
+@keyframes shake{0%,60%,100%{transform:rotate(0)}66%,82%{transform:rotate(-5deg)}74%,90%{transform:rotate(5deg)}}
+.party #sky{background:linear-gradient(#241a66,#8c3f96 48%,#ff9a78 82%,#ffcf8a)}
+.party #ground{background:linear-gradient(#a6e07a,#5aa84e 26%,#2d6a44);box-shadow:none}
+main{position:relative;max-width:36rem;margin:0 auto;padding:max(18px,7vh) 20px 0;transition:opacity .3s;text-shadow:0 1px 6px #1a0e3099}
+.busy main{opacity:0;pointer-events:none}
+h1{font-size:clamp(24px,3.2vmin + 13px,40px);line-height:1.15;font-weight:800;text-wrap:balance}
+p{margin-top:.55em;text-wrap:balance}
+form{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
+input,button{font:inherit;border:2px solid #1a0e30;border-radius:.7em;padding:.5em .9em}
+input{width:14.5em;color:#fff6e0;background:#1a0e30b3;text-align:center;letter-spacing:.06em}
+input::placeholder{color:#fff6e080}
+button{font-weight:800;color:#fff;background:linear-gradient(#ff6a5c,#ce2438 60%,#a5162e);box-shadow:inset 0 2px 0 #ffc0b0,0 4px 0 #1a0e30;text-shadow:0 2px 0 #6e0d22;cursor:pointer}
+button:active{transform:translateY(3px);box-shadow:inset 0 2px 0 #ffc0b0,0 1px 0 #1a0e30}
+:focus-visible{outline:3px solid #ffe169;outline-offset:2px}
+#why{min-height:1.45em;color:#ffe169}
+a{color:#ffe169}
+small{font-size:15px}
+@media (max-height:430px){main{padding-top:12px}p{margin-top:.3em}form{margin-top:10px}}
+@media (prefers-reduced-motion:reduce){#gift{animation:none!important}}
+</style>
+</head>
+<body>
+<div id="sky"><div id="ground"></div><div id="gift"></div></div>
+<main>
+	<h1>This present has a name on it.</h1>
+	<p>If it's yours, open it with the whole link you were given, or type the code from the end of it.</p>
+	<form>
+		<input id="code" aria-label="The code" placeholder="abcd-efgh-jkmn-pqrs" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="60">
+		<button>Open it</button>
+	</form>
+	<p id="why" role="alert"></p>
+	<p><small>Not yours? <a href="../">The rest of the site</a> is open to everyone.</small></p>
+	<noscript><p>Presents need JavaScript to open.</p></noscript>
+</main>
+<script>
+(() => {
+const $ = (id) => document.getElementById(id), root = document.documentElement, bytes = (s) => new TextEncoder().encode(s);
+const fit = () => {
+	const d = devicePixelRatio || 1, k = Math.min(innerWidth / 420, innerHeight / 290);
+	const snap = (v) => Math.max(1, Math.floor(v * d)) / d;
+	root.style.setProperty('--k', snap(Math.max(k, .5)));
+	root.style.setProperty('--g', snap(Math.max(k * 2.3, 1.2)));
+};
+fit(); addEventListener('resize', fit);
+const now = new Date(), mon = +(/month=(\d+)/.exec(location.search)?.[1] ?? now.getMonth() + 1);
+if (!(mon === 12 || (mon === 1 && now.getDate() <= 6))) root.classList.add('party');
+
+// Locked files are AES-CTR, which opens while it downloads, so the progress bar still means something.
+// Each starts with the 16 bytes its counter starts from; the last four of those count the blocks.
+const opener = (key) => {
+	let iv = new Uint8Array(0), at = 0;
+	return new TransformStream({ async transform(c, out) {
+		if (iv.length < 16) {
+			const t = new Uint8Array(iv.length + c.length);
+			t.set(iv); t.set(c, iv.length);
+			iv = t.slice(0, 16); c = t.subarray(16);
+		}
+		if (!c.length) return;
+		const skip = at % 16, b = new Uint8Array(skip + c.length), counter = iv.slice();
+		b.set(c, skip);
+		new DataView(counter.buffer).setUint32(12, Math.floor(at / 16));
+		at += c.length;
+		out.enqueue(new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-CTR', counter, length: 32 }, key, b), skip));
+	} });
+};
+const open = async (code) => {
+	if (!window.DecompressionStream || !(window.crypto && crypto.subtle)) throw new Error('This browser is too old for presents. A newer one knows the way.');
+	const word = await crypto.subtle.importKey('raw', bytes(code), 'PBKDF2', false, ['deriveKey']);
+	const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: bytes('sideblabs festa'), iterations: 100000 }, word, { name: 'AES-CTR', length: 256 }, false, ['decrypt']);
+	const r = await fetch('page.bin', { cache: 'no-cache' });
+	if (!r.ok) throw new Error('The present is stuck in the chimney (' + r.status + '). Try again in a minute.');
+	const packed = new Response(await r.arrayBuffer());
+	let page = '';
+	try { page = await new Response(packed.body.pipeThrough(opener(key)).pipeThrough(new DecompressionStream('gzip'))).text(); } catch (e) { /* the wrong code makes gibberish, and gibberish does not unzip */ }
+	if (!page.startsWith('<!DOCTYPE html>')) return false;
+	try { localStorage.setItem('festa-code', code); } catch (e) { /* then it needs the whole link every time */ }
+	const get = window.fetch.bind(window);
+	window.fetch = async (u, o) => {
+		const r = await get(u, o);
+		return r.ok && /\bgame\.bin(\?|$)/.test(String(u && u.url || u)) ? new Response(r.body.pipeThrough(opener(key)), { headers: r.headers }) : r;
+	};
+	document.open(); document.write(page); document.close();
+	return true;
+};
+
+const clean = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+let busy = false;
+const knock = async () => {
+	if (busy) return;
+	busy = true;
+	root.classList.remove('no'); root.classList.add('busy');
+	const given = clean(location.hash);
+	let kept = '', why = '';
+	try { kept = localStorage.getItem('festa-code') || ''; } catch (e) { /* no memory, no problem */ }
+	try {
+		if (given || kept) if (await open(given || kept)) return;
+		if (given) why = "That's not the code. Nice try, Kevin.";
+	} catch (e) { why = e instanceof TypeError ? 'No internet, no present. Try again in a minute.' : e.message; }
+	busy = false;
+	$('why').textContent = why;
+	root.classList.remove('busy'); root.classList.toggle('no', !!why);
+};
+document.querySelector('form').addEventListener('submit', (e) => {
+	e.preventDefault();
+	// (a whole link pasted into the box is fine too)
+	const code = clean($('code').value.split('#').pop());
+	if (!code) return $('code').focus();
+	history.replaceState(null, '', '#' + code.replace(/(.{4})(?=.)/g, '$1-'));
+	knock();
+});
+addEventListener('hashchange', knock);
+knock();
+})();
+</script>
+</body>
+</html>
