@@ -79,16 +79,22 @@ section + section { border-top: 1px solid var(--line); }
 .hero { position: relative; background: #04050b; }
 .hero-art { position: relative; }
 .hero-art img { width: min(100%, calc(80vh * 16 / 9)); height: auto; margin: 0 auto; } /* all of it, the logo and the kids, as big as the screen allows (the night of its edges either side) */
-/* The picture alive, as on the game's title screen: js/title.js lays a canvas over the still picture, exactly on it, with the date under the name as text (56 of the picture's 180 pixels down, 7 of its 320 pixels tall, as in the game) */
+/* The picture alive, as on the game's title screen: js/title.js lays the game's own stage over the still picture, exactly on it, with the date under the name as text (57 of the picture's 180 pixels down, 7 of its 320 pixels tall, as in the game) */
 .title-live {
   position: absolute; top: 0; left: 50%; width: min(100%, calc(80vh * 16 / 9)); aspect-ratio: 16 / 9; transform: translateX(-50%);
   container-type: inline-size; pointer-events: none; opacity: 0; transition: opacity 0.8s;
 }
 .title-live.on { opacity: 1; }
-.title-live canvas { display: block; width: 100%; height: 100%; }
+/* The stage, as the game's own style sheet has it: its canvases, one over another, each as many of its pixels (--s) as they are of the game's; what the light does in the air is laid over them, only ever brightening */
+.title-live .stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; overflow: hidden; isolation: isolate; background: #05060c; }
+.title-live .layer { position: absolute; left: 0; top: 0; height: 100%; image-rendering: pixelated; }
+.title-live .sprites { position: absolute; inset: 0; width: 100%; height: 100%; }
+.title-live .air { position: absolute; left: 0; top: 0; mix-blend-mode: screen; }
+.title-live .fader, .title-live .shake-mask { display: none; }
 .title-live p {
-  position: absolute; left: 0; right: 0; top: 31.11%; margin: 0; text-align: center;
-  font: 400 2.1875cqw/1 var(--pixel); color: #b8b8c8; letter-spacing: 0.08em; text-shadow: 0.3125cqw 0.3125cqw 0 #05060c;
+  position: absolute; left: 0; right: 0; top: 31.67%; margin: 0; text-align: center;
+  font: 400 2.1875cqw/1 var(--pixel); color: #d6cedc; letter-spacing: 0.08em; --o: 0.15625cqw;
+  text-shadow: var(--o) 0 #05060c, calc(0px - var(--o)) 0 #05060c, 0 var(--o) #05060c, 0 calc(0px - var(--o)) #05060c, 0.3125cqw 0.3125cqw 0 #05060c;
 }
 .hero-art::after { /* fading down into the page */
   content: ''; position: absolute; inset: auto 0 0 0; height: 10%;
@@ -163,9 +169,9 @@ a.video:hover .play { transform: translate(calc(-50% - 2px), calc(-50% - 2px)); 
   height: 286px; display: flex; align-items: flex-end; justify-content: center; margin-bottom: 18px;
   background: radial-gradient(ellipse 70px 10px at 50% calc(100% - 4px), rgba(0, 0, 0, 0.55), transparent 70%);
 }
-/* Each kid is a strip of 48 frames, side by side, at the game's own size: six seconds of them standing there as the game plays it (a frame is --wide by --tall of the game's pixels). Shown six times that size, so every pixel is as wide as the next */
+/* Each kid is a strip of 48 frames, side by side, as fine as the game draws them: six seconds of them standing there as the game plays it (a frame is --wide by --tall of its pixels). Shown three times that size, so every pixel is as wide as the next */
 .kid .sprite {
-  --k: 6px;
+  --k: 3px;
   width: calc(var(--wide) * var(--k)); height: calc(var(--tall) * var(--k));
   background-repeat: no-repeat; background-size: calc(var(--wide) * var(--k) * 48) 100%;
   animation: kid 6s steps(48) infinite;
@@ -243,7 +249,6 @@ footer a { color: var(--muted); }
   .story { grid-template-columns: 1fr; }
   .kids, .features { grid-template-columns: 1fr; }
   .kid .stage { height: auto; padding-top: 6px; } /* one under the other: each only as tall as the kid is */
-  .kid .sprite { --k: 5px; }
   .gallery { grid-template-columns: 1fr; }
 }
 @media (max-width: 520px) {

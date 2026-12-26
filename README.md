@@ -52,7 +52,7 @@ Where the pictures come from:
 
 | Track | Picture | From |
 |---|---|---|
-| The Last Herald | `last-herald.png` | the game's store screenshots (`last-herald/assets/screens/1-title.png`), at half the size |
+| The Last Herald | `last-herald.webp` | the game's title screen, at half the size of the store's screenshot (`tools/release/site.mjs` in the game's repository makes it) |
 | The Last Herald 2 | `last-herald-2.webp` | `last-herald-2/shots/title.png` |
 | Armada Zero: Firestorm | `armada-zero.png` | a capture of the hangar screen (`spaceshooter/test_output/m4_art`) |
 | Robin & Coco | `robin-coco.png` | the Play feature graphic (`watchfaces/store/roomie`) |
@@ -85,10 +85,10 @@ The Last Herald's footer and the two privacy policies link to the form too, inst
 
 The two old repositories are still there and still published, because things point at them:
 
-- Google Play has The Last Herald's privacy policy as `https://logge.github.io/last-herald/privacy/`, and the watch faces' as `https://logge.github.io/last-herald/watchfaces/privacy/`. The same pages are now at `https://sideblabs.com/last-herald/privacy/` and `https://sideblabs.com/last-herald/watchfaces/privacy/`; once the domain is up, the Play Console can be given those instead.
+- Google Play had the watch faces' privacy policy as `https://logge.github.io/last-herald/watchfaces/privacy/`. The same page is at `https://sideblabs.com/last-herald/watchfaces/privacy/`: give the Play Console that instead, if it hasn't got it. (The Last Herald's listing has its page here already.)
 - ThreadMix's installers are the `threadmix` repository's releases. The download buttons point there, and that doesn't need to change. (The Amiga version of The Last Herald is a release of this repository.)
 
-For as long as both copies of a site are up, a change to one has to be made in the other too. Once the domain is up, the old ones could be replaced by a page that sends visitors on to the new address.
+The Last Herald's old site is retired: change it only here. ThreadMix's has to be changed in both for as long as both are up. Now that the domain is up, the old ones could be replaced by a page that sends visitors on to the new address.
 
 ## Robin & Coco
 

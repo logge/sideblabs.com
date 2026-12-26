@@ -66,7 +66,7 @@ This guide follows the English text.
 =============================================================================
 
   Walk ............ Click the ground or an exit.
-  Hurry ........... Double-click the ground or an exit.
+  Run ............. Double-click the ground or an exit.
   Verb coin ....... Click a thing or person: LOOK, USE, TALK.
   Look ............ Right-click a thing.
   Inventory ....... The bag, bottom right (I). USE an item to hold it, then
