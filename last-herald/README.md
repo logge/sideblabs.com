@@ -23,7 +23,11 @@ The Amiga 1200 version (from the game's port, its `release.sh`) is a release of 
 
 ## The trailer
 
-The trailer (https://www.youtube.com/watch?v=PE8nIEQJ5BU) is on the page twice: "Watch the trailer" under the stores' buttons at the top, and the picture of the square beside the story, with a play button on it. Both are links to it on YouTube with `data-film`, so a plain click plays it in a window on the page (the end of `js/site.js`).
+The trailer (https://www.youtube.com/watch?v=2ISAlMZBvYg) is on the page twice: "Watch the trailer" under the stores' buttons at the top, and the picture of the square beside the story, with a play button on it. Both are links to it on YouTube with `data-film`, so a plain click plays it in a window on the page (the end of `js/site.js`).
+
+## The film about the new graphics
+
+The section before the Amiga's has the film where the kids notice the new graphics (https://www.youtube.com/watch?v=avCPCyTSnN8), a link with `data-film` like the trailer's. Its picture, `assets/new-look.webp`, is from the film, 15 seconds in, with the play button off to the side (`aside`), so it doesn't cover Danny.
 
 ## Playing it here
 

@@ -155,6 +155,7 @@ a.video .play {
   display: grid; place-items: center; color: var(--ink); background: rgba(10, 12, 25, 0.78); border: 2px solid var(--gold);
   box-shadow: 4px 4px 0 #04050b; transition: transform 0.12s, background 0.12s;
 }
+a.video.aside .play { left: 85%; top: 74%; } /* where there's nobody behind it */
 a.video .play svg { width: 40px; height: 40px; }
 a.video:hover .play { transform: translate(calc(-50% - 2px), calc(-50% - 2px)); background: var(--panel); }
 
