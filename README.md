@@ -14,7 +14,7 @@ It's plain HTML, CSS and a little JavaScript, served as it is by GitHub Pages fr
 - `last-herald/`: The Last Herald's website, with its privacy policy (`last-herald/privacy/`) and the watch faces' (`last-herald/watchfaces/privacy/`). See [Two sites in folders](#two-sites-in-folders).
 - `threadmix/`: ThreadMix Auto DJ's website.
 - `robin-coco/`: Robin & Coco's website, with its privacy policy (`robin-coco/privacy/`). See [Robin & Coco](#robin--coco).
-- `armada-zero/`: Armada Zero: Firestorm's website, with its privacy policy (`armada-zero/privacy/`). Plain HTML and CSS, no scripts. Its type, `armada-zero/fonts/armada-pixel.ttf`, is the game's own pixel font, built by `armada-zero/tools/make_font.py`.
+- `armada-zero/`: Armada Zero: Firestorm's website, with its privacy policy (`armada-zero/privacy/`). See [Armada Zero](#armada-zero).
 - `cozy-chaos/`: Cozy Chaos: Pixel Fireplace's website, with its privacy policy (`cozy-chaos/privacy/`). See [Cozy Chaos](#cozy-chaos).
 - `tools/make_images.py`: draws the icons and the link-preview picture (`assets/og.png`). Run it again if the look changes: `python tools/make_images.py` (it needs Pillow).
 
@@ -54,7 +54,7 @@ Where the pictures come from:
 |---|---|---|
 | The Last Herald | `last-herald.webp` | the game's title screen, at half the size of the store's screenshot (`tools/release/site.mjs` in the game's repository makes it) |
 | The Last Herald 2 | `last-herald-2.webp` | `last-herald-2/shots/title.png` |
-| Armada Zero: Firestorm | `armada-zero.png` | a capture of the hangar screen (`spaceshooter/test_output/m4_art`) |
+| Armada Zero: Firestorm | `armada-zero.png` | drawn from the game's own art (`tools/store/make_site_art.py scene` in the game's repository, `spaceshooter`) |
 | Robin & Coco | `robin-coco.png` | the Play feature graphic (`watchfaces/store/roomie`) |
 | ThreadMix Auto DJ | `threadmix.webp` | the turntable visualizer (`threadmix/assets/shots`) |
 | Cozy Chaos: Pixel Fireplace | `cozy-chaos.png` | the Play feature graphic (`holidayfireplace/store`) |
@@ -118,6 +118,15 @@ Google Play has the watch faces' privacy policy as `https://logge.github.io/last
 - `assets/tv/` and `assets/phone/`: the Play screenshots (`holidayfireplace/store`), at the room's own size (a sixth of the TV's, a fifth of the phone's) and shown with their pixels sharp. `assets/gags/` are stills drawn by `js/room.js`. `assets/title.png` is the name as the store's pictures have it (`tools/store_art.py`'s `title`), `assets/og.png` the Play feature graphic.
 
 **When it's out on Google Play:** in `index.html` there's a comment over "Coming soon to Google Play" with the link to put in its place; the "Coming soon" in the bar and the "Not out yet" section go. On the hub, change the track's status to `<span class="status live">Released</span>` and add the Google Play link.
+
+## Armada Zero
+
+`armada-zero/` is Armada Zero: Firestorm's own site, **https://sideblabs.com/armada-zero/**, made here (the game's repository is `spaceshooter`). It has been out since December 2026: on Google Play for Android, and on itch.io for Windows and Linux.
+
+- `index.html`: the page. The links to the two stores are in it twice, at the top and under "Get the game"; the hub's track has them too.
+- `privacy/`: its privacy policy, **https://sideblabs.com/armada-zero/privacy/**. It says the same as the game's Data safety form in the Play Console (`docs/DATA_SAFETY.md` in the game's repository): if one changes, change the other.
+- `css/site.css`: the look. Plain HTML and CSS, no scripts. Its type, `fonts/armada-pixel.ttf`, is the game's own pixel font, built by `tools/make_font.py`.
+- `assets/`: all the pictures but Vega's, Brick's and Wren's portraits are made by `python tools/store/make_site_art.py`, run in the game's repository with this one beside it: the burning title (filmed from the game's own code), the scene at the top and its smaller one for phones, the link preview, the screenshots, the pilots, the ship and the icons. Run it again when the game's look changes. The scenes are kept at the game's own pixel size, and the page draws them larger with sharp edges.
 
 ## Publishing
 

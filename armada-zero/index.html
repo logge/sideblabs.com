@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Armada Zero: Firestorm</title>
-  <meta name="description" content="Armada Zero: Firestorm is a co-op pixel art space shooter for one to four players on the same wifi. It's in development.">
+  <meta name="description" content="Armada Zero: Firestorm is a co-op pixel art space shooter for one to four players on the same wifi. It's out now, free, for Android, Windows and Linux.">
   <meta name="theme-color" content="#0b0f18">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/icon-64.png">
   <link rel="apple-touch-icon" href="assets/icon-180.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Armada Zero: Firestorm">
-  <meta property="og:description" content="A co-op pixel art space shooter for one to four players on the same wifi. In development.">
+  <meta property="og:description" content="A co-op pixel art space shooter for one to four players on the same wifi. Out now, free, for Android, Windows and Linux.">
   <meta property="og:image" content="https://sideblabs.com/armada-zero/assets/og.png">
   <meta property="og:url" content="https://sideblabs.com/armada-zero/">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,20 +21,32 @@
 
 <nav class="bar" aria-label="Armada Zero: Firestorm">
   <a href="../"><span aria-hidden="true">&lt;</span> Side B Labs</a>
-  <span class="chip">In development</span>
+  <a class="chip" href="#download">Out now</a>
 </nav>
 
 <header class="hero">
   <div class="wrap">
     <h1 class="logo">
-      <span class="title"><img src="assets/logo-title.svg" width="397" height="50" alt="Armada Zero"></span>
-      <span class="sub"><img src="assets/logo-sub.svg" width="189" height="27" alt="Firestorm"></span>
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="assets/title.png">
+        <img src="assets/title.webp" width="430" height="136" alt="Armada Zero: Firestorm">
+      </picture>
     </h1>
     <p class="tagline px">The Armada is waking. Fly.</p>
+    <p class="out px">Out now</p>
+    <div class="stores">
+      <a class="btn store" href="https://play.google.com/store/apps/details?id=com.armadazero.firestorm" rel="noopener"><small>For Android</small>Google Play</a>
+      <a class="btn store" href="https://plogarn.itch.io/armada-zero-firestorm" rel="noopener"><small>For Windows and Linux</small>itch.io</a>
+    </div>
+    <p class="free">It's free, with no ads and nothing to buy.</p>
+  </div>
+</header>
 
-    <div class="hangar">
+<main>
+  <section class="deck">
+    <div class="wrap hangar">
       <div class="panel pilot-panel">
-        <div class="portrait" role="img" aria-label="Commander Vega, the wing leader: long dark hair tied back, grey eyes, a dark flight suit with an officer's collar." style="background-image: url(assets/pilots/vega.png); --tone: #3a6f8f"></div>
+        <div class="portrait" role="img" aria-label="Commander Vega, the wing leader: long dark hair tied back, grey eyes, a dark blue uniform with gold edges." style="background-image: url(assets/pilots/vega-commander.png); --tone: #3a6f8f"></div>
         <div class="ship">
           <span class="px">Lancer</span>
           <img class="pixel" src="assets/lancer.png" width="32" height="24" alt="The Lancer, a small cyan fighter.">
@@ -44,36 +56,34 @@
       </div>
 
       <div class="brief">
-        <p class="lede">I'm making this game because I wanted something fun to play in co-op with my friends.</p>
-        <p>Everyone flies their own ship on their own phone or computer, on the same wifi, and together we try to get through a fleet that throws far too many bullets at us.</p>
-        <p>It isn't finished, so there's nothing to download yet. This page shows where it is right now.</p>
+        <p class="lede">The game is out! I made it because I wanted something fun to play in co-op with my friends, and now you can play it with yours.</p>
+        <p>Everyone flies their own ship on their own phone or computer, on the same wifi, and together you try to get through a fleet that throws far too many bullets at you. It works fine alone too.</p>
         <ul class="wallet">
-          <li class="cores">In development</li>
-          <li class="relics">No release date yet</li>
+          <li class="cores">Android, Windows and Linux</li>
+          <li class="relics">Free</li>
         </ul>
         <div class="menu">
-          <a class="btn first" href="#game">How it plays</a>
+          <a class="btn first" href="#download">Get the game</a>
+          <a class="btn" href="#game">How it plays</a>
           <a class="btn" href="#wing">The wing</a>
-          <a class="btn" href="#status">Where it stands</a>
+          <a class="btn" href="#screens">Screenshots</a>
         </div>
       </div>
     </div>
-  </div>
-</header>
+  </section>
 
-<main>
   <section id="game">
     <div class="wrap">
       <p class="eyebrow px">The game</p>
       <h2>How it plays</h2>
       <p class="intro">Armada Zero: Firestorm is a co-op space shooter in pixel art. An old war fleet is waking up, system by system, and you fly the last strike wing that can stop it.</p>
       <div class="cards">
-        <article class="panel card"><span class="n px">1</span><h3>One to four players</h3><p>One device each, on the same wifi. Phones and computers can play together, and it works fine alone too.</p></article>
-        <article class="panel card"><span class="n px">2</span><h3>Six weapons at once</h3><p>Your ship carries up to six weapons at the same time, all powered by one reactor.</p></article>
-        <article class="panel card"><span class="n px">3</span><h3>A lot of bullets</h3><p>The enemy fire gets thicker the further you get. You have shields, bombs and a dash to get through it.</p></article>
+        <article class="panel card"><span class="n px">1</span><h3>One to four players</h3><p>One device each, on the same wifi. It doesn't matter who's on a phone and who's on a computer, you can all fly together.</p></article>
+        <article class="panel card"><span class="n px">2</span><h3>Six weapons at once</h3><p>There are eleven weapons, and most ships carry six of them. They all fire at once and share one reactor, so if you load up too much they slow down.</p></article>
+        <article class="panel card"><span class="n px">3</span><h3>A lot of bullets</h3><p>The enemy fire gets thicker the further you get. But the bullets only hit the small dot in the middle of your ship, and you can dash right through the worst of it.</p></article>
         <article class="panel card"><span class="n px">4</span><h3>Better together</h3><p>Hit an enemy from two sides and it takes more damage. When someone goes down, a friend can fly over and bring them back.</p></article>
-        <article class="panel card"><span class="n px">5</span><h3>Short runs</h3><p>A run is a strike into the fleet that ends at a capital ship. Between the fights you pick an upgrade card, and what you earn stays with you for the next run.</p></article>
-        <article class="panel card"><span class="n px">6</span><h3>The pilots talk</h3><p>The story is told over the radio while you fly, and every line is voiced.</p></article>
+        <article class="panel card"><span class="n px">5</span><h3>Short runs</h3><p>A run is a strike into the fleet that takes about twenty minutes and ends at a capital ship. Between the fights you pick an upgrade card, and what you earn stays with you for the next run.</p></article>
+        <article class="panel card"><span class="n px">6</span><h3>The pilots talk</h3><p>There's a campaign in seven acts. The story is told over the radio while you fly, and every line is voiced.</p></article>
       </div>
     </div>
   </section>
@@ -82,7 +92,7 @@
     <div class="wrap">
       <p class="eyebrow px">The pilots</p>
       <h2>The wing</h2>
-      <p class="intro">Three pilots to start with.</p>
+      <p class="intro">You start with these three, and nine more join you during the campaign.</p>
       <div class="wing">
         <article class="panel pilot vega">
           <div class="portrait" role="img" aria-label="Vega: long dark hair tied back, grey eyes, a calm half-smile." style="background-image: url(assets/pilots/vega.png)"></div>
@@ -103,73 +113,113 @@
           <p>On her first deployment, and sure she's the best flyer in the wing.</p>
         </article>
       </div>
-      <p class="after">Nine more join later.</p>
+      <div class="crew">
+        <article class="panel mate cinder">
+          <div class="portrait" role="img" aria-label="Cinder: a man of about sixty with cropped white hair, a white beard and burn scars." style="background-image: url(assets/pilots/cinder.png)"></div>
+          <div><h3>Cinder</h3><p class="role px">Old veteran</p></div>
+        </article>
+        <article class="panel mate suture">
+          <div class="portrait" role="img" aria-label="Suture: long braids in a high tail and a teal jacket with a red cross." style="background-image: url(assets/pilots/suture.png)"></div>
+          <div><h3>Suture</h3><p class="role px">Combat medic</p></div>
+        </article>
+        <article class="panel mate solace">
+          <div class="portrait" role="img" aria-label="Solace: long black hair with a silver streak and a leather jacket." style="background-image: url(assets/pilots/solace.png)"></div>
+          <div><h3>Solace</h3><p class="role px">Last of her wing</p></div>
+        </article>
+        <article class="panel mate oracle">
+          <div class="portrait" role="img" aria-label="Oracle: black hair with a straight fringe and a glowing lens over one eye." style="background-image: url(assets/pilots/oracle.png)"></div>
+          <div><h3>Oracle</h3><p class="role px">Strategist</p></div>
+        </article>
+        <article class="panel mate flicker">
+          <div class="portrait" role="img" aria-label="Flicker: platinum hair, goggles pushed up and a yellow racing suit." style="background-image: url(assets/pilots/flicker.png)"></div>
+          <div><h3>Flicker</h3><p class="role px">Racing pilot</p></div>
+        </article>
+        <article class="panel mate ledger">
+          <div class="portrait" role="img" aria-label="Ledger: grey hair and beard, and thin glasses." style="background-image: url(assets/pilots/ledger.png)"></div>
+          <div><h3>Ledger</h3><p class="role px">Quartermaster</p></div>
+        </article>
+        <article class="panel mate anvil">
+          <div class="portrait" role="img" aria-label="Anvil: a big man with a dark beard and heavy armour." style="background-image: url(assets/pilots/anvil.png)"></div>
+          <div><h3>Anvil</h3><p class="role px">Shield engineer</p></div>
+        </article>
+        <article class="panel mate ramrod">
+          <div class="portrait" role="img" aria-label="Ramrod: cropped blond hair, a scarred jaw and a wide grin." style="background-image: url(assets/pilots/ramrod.png)"></div>
+          <div><h3>Ramrod</h3><p class="role px">Demolitions</p></div>
+        </article>
+        <article class="panel mate unknown">
+          <div class="portrait" aria-hidden="true">?</div>
+          <div><h3>Number twelve</h3><p class="role px">Not telling</p></div>
+        </article>
+      </div>
     </div>
   </section>
 
   <section id="screens">
     <div class="wrap">
       <p class="eyebrow px">Screenshots</p>
-      <h2>From the current build</h2>
-      <p class="intro">These are from the build I'm working on, so some of the art is still temporary.</p>
+      <h2>What it looks like now</h2>
+      <p class="intro">Most of the game has been redrawn since I first put this page up: the title, the ships, the skies and the explosions. All of these are from the version you can download.</p>
       <div class="shots">
         <figure class="wide">
-          <a href="assets/screens/hangar.webp"><img src="assets/screens/hangar.webp" width="1280" height="720" alt="The hangar: the game's title, Commander Vega and her ship the Lancer in a panel, and the menu."></a>
-          <figcaption>The hangar.</figcaption>
+          <a href="assets/screens/eclipse.webp"><img src="assets/screens/eclipse.webp" width="1280" height="720" loading="lazy" alt="The Lancer firing a long white beam through spirals of pink bullets, between a burning planet and a small black hole."></a>
+          <figcaption>The Eclipse, the last sector.</figcaption>
         </figure>
         <figure class="side">
-          <a href="assets/screens/gate.webp"><img src="assets/screens/gate.webp" width="1280" height="720" loading="lazy" alt="A small cyan ship firing at an armoured wall with gold locks, pink bullets coming back, a planet below."></a>
-          <figcaption>The Gate.</figcaption>
-        </figure>
-        <figure class="side">
-          <a href="assets/screens/warden.webp"><img src="assets/screens/warden.webp" width="1280" height="720" loading="lazy" alt="The ship in an asteroid field, facing a large pale ship in a red ring."></a>
-          <figcaption>Warden Tempest.</figcaption>
-        </figure>
-        <figure>
-          <a href="assets/screens/singularity.webp"><img src="assets/screens/singularity.webp" width="1280" height="720" loading="lazy" alt="The ship inside a shrinking ring around a glowing core, Brick on the radio: field is shrinking, stay inside it."></a>
+          <a href="assets/screens/singularity.webp"><img src="assets/screens/singularity.webp" width="1280" height="720" loading="lazy" alt="A ship circling a black hole that fires a stream of pink bullets."></a>
           <figcaption>The Singularity.</figcaption>
         </figure>
-        <figure>
-          <a href="assets/screens/core.webp"><img src="assets/screens/core.webp" width="1280" height="720" loading="lazy" alt="The ship firing a line of shots past a ring of pink bullets around a golden machine."></a>
-          <figcaption>A command core.</figcaption>
+        <figure class="side">
+          <a href="assets/screens/crew.webp"><img src="assets/screens/crew.webp" width="1280" height="720" loading="lazy" alt="Two ships fighting in the same arena above a brown planet, with explosions between them."></a>
+          <figcaption>Two players in the same fight.</figcaption>
+        </figure>
+        <figure class="half">
+          <a href="assets/screens/gate.webp"><img src="assets/screens/gate.webp" width="1280" height="720" loading="lazy" alt="A huge armoured wall breaking up in a row of explosions while three ships fly away from it."></a>
+          <figcaption>The Gate, on its way down.</figcaption>
+        </figure>
+        <figure class="half">
+          <a href="assets/screens/capital.webp"><img src="assets/screens/capital.webp" width="1280" height="720" loading="lazy" alt="The Lancer over the deck of an enormous ship, with rings of bullets around a gun turret."></a>
+          <figcaption>The capital ship at the end of a run.</figcaption>
+        </figure>
+        <figure class="side">
+          <a href="assets/screens/cards.webp"><img src="assets/screens/cards.webp" width="1280" height="720" loading="lazy" alt="Four upgrade cards to choose between: Scatter, Mine Layer, Capacitor Bank and Rebound Rounds."></a>
+          <figcaption>Picking an upgrade.</figcaption>
+        </figure>
+        <figure class="side">
+          <a href="assets/screens/map.webp"><img src="assets/screens/map.webp" width="1280" height="720" loading="lazy" alt="A star chart of act three with the missions on it."></a>
+          <figcaption>The campaign map.</figcaption>
+        </figure>
+        <figure class="side">
+          <a href="assets/screens/hangar.webp"><img src="assets/screens/hangar.webp" width="1280" height="720" loading="lazy" alt="The hangar: the burning title, Commander Vega, a hologram of the Lancer, and the menu."></a>
+          <figcaption>The hangar.</figcaption>
         </figure>
       </div>
     </div>
   </section>
 
-  <section id="status" class="stripe">
+  <section id="download" class="stripe">
     <div class="wrap">
-      <p class="eyebrow px">Development</p>
-      <h2>Where it stands</h2>
-      <p class="intro">I play it on my computer and on my phone as I build it. This is roughly what works and what doesn't yet.</p>
-      <div class="status">
-        <div class="panel done">
-          <h3>Works now</h3>
-          <ul>
-            <li>A whole run, from the first sector to the capital ship</li>
-            <li>Co-op over wifi, phone and computer together</li>
-            <li>The hangar, with ships, weapons and pilots to level up</li>
-            <li>Vega, Brick and Wren, with their voices</li>
-          </ul>
+      <p class="eyebrow px">Download</p>
+      <h2>Get the game</h2>
+      <p class="intro">It's free in both places. Play it on your own, or get your friends to install it and meet up on the same wifi.</p>
+      <div class="get">
+        <div class="panel phone">
+          <h3>On your phone</h3>
+          <p>Install it from Google Play like any other app. You can sign in to Google Play Games for highscores and achievements, but you don't have to.</p>
+          <a class="btn first" href="https://play.google.com/store/apps/details?id=com.armadazero.firestorm" rel="noopener">Google Play</a>
         </div>
-        <div class="panel now">
-          <h3>Working on</h3>
-          <ul>
-            <li>The campaign and its story</li>
-            <li>The other nine pilots</li>
-          </ul>
+        <div class="panel pc">
+          <h3>On your computer</h3>
+          <p>Download the zip for Windows or Linux from itch.io, unzip it and start the game. Keyboard and mouse work, and so does a gamepad.</p>
+          <p>Windows may warn you the first time, because I haven't paid for a certificate. Click More info, then Run anyway.</p>
+          <a class="btn first" href="https://plogarn.itch.io/armada-zero-firestorm" rel="noopener">itch.io</a>
         </div>
-        <div class="panel later">
-          <h3>Left to do</h3>
-          <ul>
-            <li>Final art in place of what's temporary</li>
-            <li>Three and four players on mixed devices</li>
-            <li>Gamepad support</li>
-            <li>Highscores and achievements through Google Play Games</li>
-          </ul>
+        <div class="panel lan">
+          <h3>With your friends</h3>
+          <p>Everyone needs the same version of the game and has to be on the same wifi. One of you picks Host LAN, and the rest pick Join LAN.</p>
+          <p>Phones and computers can mix however you like. It doesn't work over the internet, so you'll have to be in the same place.</p>
         </div>
       </div>
-      <p class="closing">The plan is Android and Windows. There will be no ads, and the game won't collect anything about you: the <a href="privacy/">privacy policy</a> has the details. If you have ideas or questions, <a href="../#contact">write to me</a>.</p>
+      <p class="closing">I'm still working on the game, so there will be updates. If something breaks, or if you have an idea, <a href="../#contact">write to me</a>. There's a <a href="privacy/">privacy policy</a> too, and the short version is that I don't collect anything.</p>
     </div>
   </section>
 </main>

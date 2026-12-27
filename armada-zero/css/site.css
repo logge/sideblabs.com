@@ -50,39 +50,34 @@ a:hover { color: #fff; }
 }
 .bar a { font-size: 16px; line-height: 24px; text-decoration: none; color: var(--ink); white-space: nowrap; }
 .bar a:hover { color: var(--accent); }
-.bar a + a { overflow: hidden; text-overflow: ellipsis; color: var(--dim); }
+.bar a + a:not(.chip) { overflow: hidden; text-overflow: ellipsis; color: var(--dim); }
 .chip { white-space: nowrap; display: inline-flex; align-items: center; gap: 8px; font-size: 16px; line-height: 24px; color: var(--amber); }
+.bar .chip { color: var(--good); }
+.bar .chip:hover { color: #fff; }
 .chip::before { content: ''; width: 8px; height: 8px; background: currentColor; animation: blink 1.6s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0.25; } }
 
-/* ---- The hero: the hangar ---- */
+/* ---- The hero: the Lancer and the Armada. The pictures are drawn 2 to 1, as in the game. ---- */
 .hero {
-  position: relative; overflow: hidden; padding: 56px 0 72px;
-  background: var(--bg) url('../assets/space.png') 0 0 / 1280px 720px repeat;
-  image-rendering: pixelated; animation: drift 140s linear infinite;
+  position: relative; min-height: 700px; padding: 20px 0 48px;
+  background: var(--bg) url('../assets/hero.webp') 50% 0 / 2560px 700px no-repeat; image-rendering: pixelated;
 }
-@keyframes drift { to { background-position: -1280px 0; } }
-.hero::after { content: ''; position: absolute; inset: auto 0 0; height: 120px; background: linear-gradient(to bottom, transparent, var(--bg)); pointer-events: none; }
-.hero > * { position: relative; z-index: 1; image-rendering: auto; }
-
-.logo { margin: 0 auto; width: min(794px, 100%); text-align: center; line-height: 0; }
-.logo .title, .logo .sub { position: relative; display: block; margin: 0 auto; }
-.logo img { display: block; width: 100%; height: auto; }
-.logo .sub { width: 47.6%; margin-top: 2.2%; }
-/* The glint that sweeps across the letters, as in the game. */
-.logo .title::after, .logo .sub::after {
-  content: ''; position: absolute; inset: 0;
-  background: linear-gradient(110deg, transparent 46%, rgba(255, 255, 255, 0.75) 50%, transparent 54%) 130% 0 / 300% 100% no-repeat;
-  -webkit-mask: var(--mask) center / 100% 100% no-repeat; mask: var(--mask) center / 100% 100% no-repeat;
-  animation: glint 4s linear infinite;
+.logo { margin: 0 auto; width: min(860px, 100%); line-height: 0; }
+.logo img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.tagline { margin: -48px 0 0; text-align: center; color: #dbe6f7; font-size: 16px; line-height: 24px; text-shadow: 2px 2px 0 var(--outline); }
+.out { margin: 26px 0 0; text-align: center; color: var(--gold); font-size: 40px; line-height: 48px; text-shadow: 4px 4px 0 var(--outline); }
+.stores { display: flex; justify-content: center; gap: 18px; margin: 14px auto 0; }
+.btn.store {
+  width: 300px; padding: 12px 14px 14px; color: #fff; background: #0d3442; border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--outline), 0 10px 30px rgba(0, 0, 0, 0.5);
 }
-.logo .title::after { --mask: url('../assets/logo-title-mask.svg'); }
-.logo .sub::after { --mask: url('../assets/logo-sub-mask.svg'); animation-delay: 0.5s; }
-@keyframes glint { 0% { background-position: 130% 0; } 45%, 100% { background-position: -30% 0; } }
-.tagline { margin: 22px 0 0; text-align: center; color: var(--dim); font-size: 16px; line-height: 24px; }
-.tagline::after { content: ''; display: block; width: min(480px, 70%); height: 2px; margin: 12px auto 0; background: var(--edge-hi); }
+.btn.store small { display: block; font-size: 16px; line-height: 24px; color: var(--core); }
+.btn.store:hover, .btn.store:focus-visible { background: #14505f; border-color: #fff; }
+.free { margin: 18px 0 0; text-align: center; color: #fff; text-shadow: 0 1px 3px #000, 0 0 12px #000; }
 
-.hangar { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 32px; align-items: start; margin-top: 44px; }
+/* ---- The hangar ---- */
+.deck { background: var(--bg) url('../assets/space.png') 50% 0 / 1920px 2160px repeat; border-top: 2px solid var(--edge); border-bottom: 2px solid var(--edge); }
+.hangar { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 32px; align-items: start; }
 
 /* A panel, as the game draws them: a bright top edge and two amber corners. */
 .panel {
@@ -157,11 +152,30 @@ h3 { margin: 0 0 8px; font-size: 16px; line-height: 24px; color: var(--accent); 
 .pilot.wren { --tone: #6fe08a; }
 .pilot.brick .portrait { animation-delay: -1.7s; }
 .pilot.wren .portrait { animation-delay: -3.1s; }
-.after { margin: 22px 0 0; color: var(--dim); }
+/* Those who join later */
+.crew { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 20px; }
+.mate { display: flex; align-items: center; gap: 16px; padding: 12px; border-top-color: var(--tone); }
+.mate .portrait { --size: 128px; flex: none; }
+.mate h3 { margin: 0; color: var(--tone); }
+.mate .role { margin: 0; color: var(--dim); }
+.mate.cinder { --tone: #e8d9d0; }
+.mate.suture { --tone: #4fd6c0; }
+.mate.solace { --tone: #c39bff; }
+.mate.oracle { --tone: #8f9bff; }
+.mate.flicker { --tone: #ffcf5a; }
+.mate.ledger { --tone: #b9c078; }
+.mate.anvil { --tone: #a9bdd1; }
+.mate.ramrod { --tone: #ff8a5c; }
+.mate.unknown { --tone: var(--edge-hi); }
+.mate.unknown h3 { color: var(--ink); }
+.mate.unknown .portrait { display: grid; place-items: center; animation: none; font-family: var(--pixel); font-size: 64px; line-height: 64px; color: var(--edge-hi); }
+.mate:nth-child(3n+1) .portrait { animation-delay: -2.2s; }
+.mate:nth-child(3n+2) .portrait { animation-delay: -4s; }
 
 /* Screenshots */
 .shots { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; align-items: start; }
-.shots figure { margin: 0; grid-column: span 3; }
+.shots figure { margin: 0; }
+.shots .half { grid-column: span 3; }
 .shots .wide { grid-column: 1 / span 4; grid-row: span 2; }
 .shots .side { grid-column: span 2; }
 .shots a { display: block; line-height: 0; border: 2px solid var(--edge); box-shadow: 0 0 0 2px var(--outline); }
@@ -169,17 +183,13 @@ h3 { margin: 0 0 8px; font-size: 16px; line-height: 24px; color: var(--accent); 
 .shots img { display: block; width: 100%; }
 .shots figcaption { margin-top: 8px; color: var(--dim); font-family: var(--pixel); font-size: 16px; line-height: 24px; }
 
-/* Where it stands */
-.status { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.status .panel { padding: 18px 18px 20px; border-top-color: var(--tone); }
-.status h3 { color: var(--tone); }
-.status ul { list-style: none; margin: 0; padding: 0; font-size: 16px; }
-.status li { position: relative; padding-left: 20px; margin-top: 8px; }
-.status li::before { content: ''; position: absolute; left: 0; top: 9px; width: 8px; height: 8px; background: var(--tone); }
-.status .done { --tone: var(--good); }
-.status .now { --tone: var(--accent); }
-.status .later { --tone: var(--amber); }
-.status .later li::before { background: none; border: 2px solid var(--tone); }
+/* Get the game */
+.get { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.get .panel { display: flex; flex-direction: column; padding: 18px 18px 20px; }
+.get p { margin: 0 0 14px; font-size: 16px; }
+.get .btn { margin-top: auto; }
+.get .lan { border-top-color: var(--good); }
+.get .lan h3 { color: var(--good); }
 .closing { max-width: 62ch; margin: 28px 0 0; }
 
 /* ---- The foot ---- */
@@ -191,7 +201,7 @@ footer a:hover { color: var(--accent); }
 footer span { font-size: 15px; }
 
 /* ---- The privacy policy ---- */
-.policy { padding: 48px 0 72px; background: var(--bg) url('../assets/space.png') 0 0 / 1280px 720px repeat; image-rendering: pixelated; }
+.policy { padding: 48px 0 72px; background: var(--bg) url('../assets/space.png') 50% 0 / 1920px 2160px repeat; image-rendering: pixelated; }
 .policy .doc { image-rendering: auto; width: min(760px, 100% - 32px); margin-inline: auto; padding: 28px clamp(18px, 4vw, 40px) 36px; }
 .doc h1 { margin: 0 0 4px; font-size: 32px; line-height: 40px; color: #eaf6ff; text-shadow: 3px 3px 0 var(--outline); }
 .doc .date { margin: 0 0 22px; color: var(--dim); font-family: var(--pixel); font-size: 16px; line-height: 24px; }
@@ -200,33 +210,36 @@ footer span { font-size: 15px; }
 .doc p { margin: 0 0 14px; }
 .doc ul { margin: 0 0 14px; padding-left: 22px; }
 .doc .short { padding: 14px 16px; background: #0d1420; border: 2px solid var(--edge); border-left-color: var(--good); }
-.doc .draft { padding: 14px 16px; background: #1a160c; border: 2px solid #4a3a16; border-left-color: var(--amber); color: #f1dfb4; }
 .doc .btn { display: inline-block; margin-top: 18px; font-size: 16px; line-height: 24px; }
 
 /* ---- Narrower screens ---- */
 @media (max-width: 900px) {
   .hangar { grid-template-columns: 1fr; }
-  .cards, .status { grid-template-columns: 1fr 1fr; }
-  .wing { grid-template-columns: 1fr; }
+  .hero { min-height: 860px; background-image: url('../assets/hero-small.webp'); background-size: 1120px 1000px; background-position: 50% 100%; }
+  .cards, .crew { grid-template-columns: 1fr 1fr; }
+  .wing, .get { grid-template-columns: 1fr; }
   .pilot { display: grid; grid-template-columns: auto 1fr; gap: 0 16px; align-items: center; }
   .pilot .portrait { --size: 128px; margin: 0; grid-row: 1 / span 3; }
 }
 @media (max-width: 620px) {
   body { font-size: 16px; }
-  .hero { padding: 36px 0 56px; }
+  .hero { min-height: 740px; padding: 20px 0 0; background-size: 840px 750px; }
+  .tagline { margin-top: -14px; }
+  .out { margin-top: 14px; font-size: 32px; line-height: 40px; }
+  .stores { flex-direction: column; align-items: center; gap: 14px; margin-top: 10px; }
   section { padding: 48px 0; }
   h2, .doc h1 { font-size: 24px; line-height: 32px; text-shadow: 2px 2px 0 var(--outline); }
-  .cards, .status, .shots { grid-template-columns: 1fr; }
-  .shots figure, .shots .wide, .shots .side { grid-column: auto; grid-row: auto; }
+  .cards, .shots { grid-template-columns: 1fr; }
+  .shots .half, .shots .wide, .shots .side { grid-column: auto; grid-row: auto; }
+  .crew { gap: 14px; }
+  .mate { flex-direction: column; align-items: flex-start; gap: 8px; }
   .pilot-panel { gap: 0 12px; padding: 12px; }
   .pilot-panel .portrait { --size: 128px; }
   .pilot-panel .ship img { width: 96px; height: 72px; }
   .pilot-panel .ship .px, .pilot-panel .who { font-size: 16px; line-height: 24px; }
   .brief .lede { font-size: 18px; }
-  .bar .chip { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .hero, .portrait, .pilot-panel .ship img, .chip::before { animation: none; }
-  .logo .title::after, .logo .sub::after { display: none; }
+  .portrait, .pilot-panel .ship img, .chip::before { animation: none; }
 }
