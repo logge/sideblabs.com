@@ -40,7 +40,7 @@ The first six are full width. The ones in `<div class="b-grid">` are the smaller
 
 To add a project: copy a track, give it the next number, and change the "Ten projects" in the hero, the "10 tracks" under Tracklist and on the cassette's label (`independent software · 10 tracks`, in the `<svg>` in `index.html` and in `tools/make_images.py`).
 
-**When something comes out:** Robin & Coco, Cozy Chaos and Ensemble Reader say "Coming to Google Play", and have no links yet. When they're live, change the status to `<span class="status live">Released</span>` and add, after the tags:
+**When something comes out:** Ensemble Reader says "Coming to Google Play", and has no links yet. When it's live, change the status to `<span class="status live">Released</span>` and add, after the tags:
 
 ```html
 <p class="links">
@@ -101,7 +101,7 @@ The Last Herald's old site is retired: change it only here. ThreadMix's has to b
 - `assets/sprites/`: the app's own art, from the watch face's `tools/roomie/pixellab`, each cut to its edges: the island's things, and Robin standing, shaking her fist and dancing, each a strip of frames with her feet on its bottom edge (`robin-idle.png` 4 frames of 96, `robin-huff.png` and `robin-dance.png` 9 of 132).
 - `assets/watch/` and `assets/phone/`: the Play screenshots (`watchfaces/store/roomie`), the watch's at half their size. `assets/film.png` is the promo film's thumbnail, `assets/og.png` the Play feature graphic.
 
-**When it's out on Google Play:** in `index.html`, under "Get Robin & Coco", there's a comment with the link to put in place of "Coming soon to Google Play". On the hub, change the track's status to `<span class="status live">Released</span>`.
+It's on Google Play: https://play.google.com/store/apps/details?id=dev.logge.roomie
 
 Google Play has the watch faces' privacy policy as `https://logge.github.io/last-herald/watchfaces/privacy/` (the copy here is at `/last-herald/watchfaces/privacy/`). Robin & Coco's listing can be given `https://sideblabs.com/robin-coco/privacy/` instead.
 
@@ -117,7 +117,9 @@ Google Play has the watch faces' privacy policy as `https://logge.github.io/last
 - `assets/room.png`: the room as the app has it (`fireplace/src/main/res/drawable-nodpi/room_cabin_1_wide.png`): no flames painted in, and the logs in front of the fire marked by an alpha of 254, which `js/room.js` reads, so keep the file as it is (don't optimise it). `journey.png` is the four views from the window side by side (`view_*.png`, and the forest again), `snowman.png` the avalanche's.
 - `assets/tv/` and `assets/phone/`: the Play screenshots (`holidayfireplace/store`), at the room's own size (a sixth of the TV's, a fifth of the phone's) and shown with their pixels sharp. `assets/gags/` are stills drawn by `js/room.js`. `assets/title.png` is the name as the store's pictures have it (`tools/store_art.py`'s `title`), `assets/og.png` the Play feature graphic.
 
-**When it's out on Google Play:** in `index.html` there's a comment over "Coming soon to Google Play" with the link to put in its place; the "Coming soon" in the bar and the "Not out yet" section go. On the hub, change the track's status to `<span class="status live">Released</span>` and add the Google Play link.
+It's on Google Play: https://play.google.com/store/apps/details?id=com.sideblabs.fireplace
+
+`cozychaos/privacy/` only sends visitors on to `cozy-chaos/privacy/`: it's the address the app's own menu opens, so keep it.
 
 ## Armada Zero
 

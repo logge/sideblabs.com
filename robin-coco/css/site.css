@@ -101,7 +101,6 @@ h1 { font: 400 clamp(48px, 9vw, 96px)/1 var(--pixel); text-shadow: .083em .083em
 .btn.primary { background: var(--amber); }
 a.btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--line); }
 a.btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--line); }
-.btn.soon { background: transparent; color: var(--cream); border-style: dashed; border-color: var(--cream); box-shadow: none; }
 
 /* The scene is laid out in pixels of the art (--u), from its middle, so it holds together at any width. */
 .scene { position: relative; height: calc(180 * var(--u)); margin-top: calc(-28 * var(--u)); }
