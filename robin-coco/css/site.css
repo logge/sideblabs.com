@@ -59,21 +59,23 @@ a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 2px; 
 /* ---- The island ---- */
 
 .hero {
-  --sky: linear-gradient(#286dba, #2f7fd8 30%, #4d97e4 55%, #74b2ee 75%, #c9e6f8);
-  --sea: linear-gradient(#5297e0 0 10%, #2a6fb8 10% 40%, #2f86c6 40% 80%, #3a9ed2 80%);
+  /* the sky and the sea are the app's own; the sky's bottom row is the horizon, where the sea begins */
+  --sky: url(../assets/sprites/sky-day.png); --top: #0e4199;
+  --sea: url(../assets/sprites/sea-day.png);
   --foam: #e2f0fb;
   --dim: none;
-  position: relative; overflow: hidden; background: var(--sky); color: var(--cream);
+  position: relative; overflow: hidden; color: var(--cream); image-rendering: pixelated;
+  background: var(--sky) 50% calc(100% - 76 * var(--u)) / calc(1320 * var(--u)) auto repeat-x var(--top);
 }
 .hero[data-sky='dusk'] {
-  --sky: linear-gradient(var(--indigo) 0 18%, var(--purple) 18% 40%, var(--pink) 40% 62%, var(--orange) 62% 84%, var(--amber) 84%);
-  --sea: linear-gradient(#6662a2 0 10%, #6a4688 10% 40%, #a4527a 40% 70%, #d06a60 70%);
+  --sky: url(../assets/sprites/sky-dusk.png); --top: #0d0a2a;
+  --sea: url(../assets/sprites/sea-dusk.png);
   --foam: #ffd2a8;
   --dim: saturate(.92) brightness(.93);
 }
 .hero[data-sky='night'] {
-  --sky: linear-gradient(var(--night), #181430 45%, var(--indigo));
-  --sea: linear-gradient(#3e3a7a 0 10%, #231d44 10% 50%, #262559 50%);
+  --sky: url(../assets/sprites/sky-night.png); --top: #02030c;
+  --sea: url(../assets/sprites/sea-night.png);
   --foam: #6662a2;
   --dim: saturate(.7) brightness(.55);
 }
@@ -85,7 +87,7 @@ a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 2px; 
     radial-gradient(2px 2px at 81% 14%, #fff8ee 50%, transparent 51%), radial-gradient(2px 2px at 92% 33%, #ffb565 50%, transparent 51%),
     radial-gradient(2px 2px at 14% 44%, #fff8ee 50%, transparent 51%), radial-gradient(2px 2px at 74% 46%, #fff8ee 50%, transparent 51%);
 }
-.hero[data-sky='night'] .stars, .foot .stars { display: block; }
+.foot .stars { display: block; }
 
 .hero-text { position: relative; z-index: 2; padding: clamp(36px, 7vh, 72px) clamp(18px, 4vw, 40px) 0; text-align: center; }
 h1 { font: 400 clamp(48px, 9vw, 96px)/1 var(--pixel); text-shadow: .083em .083em 0 var(--line); }
@@ -106,14 +108,14 @@ a.btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--line)
 .scene { position: relative; height: calc(180 * var(--u)); margin-top: calc(-28 * var(--u)); }
 .sprite { position: absolute; background: no-repeat 0 0 / 100% 100%; }
 .scene > .sprite, .robin { filter: var(--dim); }
-.sea { position: absolute; inset: auto 0 calc(46 * var(--u)); height: calc(30 * var(--u)); background: var(--sea); }
+.sea { position: absolute; inset: auto 0 calc(46 * var(--u)); height: calc(30 * var(--u)); background: var(--sea) 50% 0 / calc(1320 * var(--u)) auto repeat-x; image-rendering: pixelated; }
 .sand {
   position: absolute; inset: auto 0 0; height: calc(48 * var(--u)); filter: var(--dim);
   background: url(../assets/sprites/sand.png) 50% 0 / calc(660 * var(--u)) auto repeat-x; image-rendering: pixelated;
   border-top: calc(2 * var(--u)) solid var(--foam);
 }
 .wreck  { left: calc(50% - 168 * var(--u)); bottom: calc(30 * var(--u)); width: calc(63 * var(--u)); height: calc(32 * var(--u)); background-image: url(../assets/sprites/wreck.png); }
-.hut    { left: calc(50% - 104 * var(--u)); bottom: calc(26 * var(--u)); width: calc(68 * var(--u)); height: calc(60 * var(--u)); background-image: url(../assets/sprites/hut.png); }
+.hut    { left: calc(50% - 101 * var(--u)); bottom: calc(27 * var(--u)); width: calc(58 * var(--u)); height: calc(64 * var(--u)); background-image: url(../assets/sprites/hut.png); }
 .palm   { left: calc(50% + 34 * var(--u));  bottom: calc(28 * var(--u)); width: calc(81 * var(--u)); height: calc(143 * var(--u)); background-image: url(../assets/sprites/palm.png); }
 .coco   { left: calc(50% + 24 * var(--u));  bottom: calc(18 * var(--u)); width: calc(23 * var(--u)); height: calc(24 * var(--u)); background-image: url(../assets/sprites/coco.png); }
 .bottle { left: calc(50% + 128 * var(--u)); bottom: calc(36 * var(--u)); width: calc(22 * var(--u)); height: calc(23 * var(--u)); background-image: url(../assets/sprites/bottle.png); }

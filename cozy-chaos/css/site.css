@@ -110,8 +110,8 @@ h2::before {
   background: #000;
 }
 .screen > img, .screen > .room { position: absolute; inset: 0; width: 100%; height: 100%; }
-/* The stream's badge: where the app has it, 8, 6 in the room's pixels; it's not the camera's, so it never tilts */
-.screen > .badge { position: absolute; left: 2.5%; top: 3.3333%; width: 40%; height: 5%; }
+/* The stream's badge: where the app has it, 8 from the right and 5 down in the room's pixels; it's not the camera's, so it never tilts */
+.screen > .badge { position: absolute; right: 2.5%; top: 2.7778%; width: 40%; height: 5%; }
 .live .screen { cursor: pointer; touch-action: manipulation; }
 
 .under {

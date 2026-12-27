@@ -42,8 +42,11 @@
     screen.style.width = (whole >= most * 0.8 ? whole : Math.min(most, 960)) + 'px';
   }
 
-  Promise.all([load('assets/room.png'), load('assets/journey.png'), load('assets/snowman.png')]).then(function (art) {
-    var fire = new window.CozyChaos({ room: art[0], journey: art[1], snowman: art[2] });
+  var ART = ['room', 'light', 'journey', 'sky', 'snowman', 'plate', 'nutcracker'];
+  Promise.all(ART.map(function (name) { return load('assets/' + name + '.png'); })).then(function (pictures) {
+    var art = {};
+    ART.forEach(function (name, i) { art[name] = pictures[i]; });
+    var fire = new window.CozyChaos(art);
     var rctx = room.getContext('2d'), bctx = badge.getContext('2d');
     var frame = new ImageData(fire.frame, W, H);
     var mark = new ImageData(fire.badge.data, fire.badge.w, fire.badge.h);
@@ -59,6 +62,7 @@
       rctx.putImageData(frame, 0, 0);
       bctx.clearRect(0, 0, badge.width, badge.height);
       bctx.putImageData(mark, 0, 0);
+      badge.style.opacity = fire.badge.strength.toFixed(2);   // it fades when nothing's going on
 
       // The camera: crooked, shaken, and closer by just enough that the screen's corners stay covered
       var s = fire.stage, t = '';
