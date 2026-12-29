@@ -83,12 +83,12 @@ The Last Herald's footer and the two privacy policies link to the form too, inst
 
 `last-herald/` and `threadmix/` are the websites of those two projects, copied from their own repositories (`logge/last-herald` and `logge/threadmix`) so that everything is under one domain: `sideblabs.com/last-herald/` and `sideblabs.com/threadmix/`. Each has a README of its own with how it works. What was changed in the copies: the addresses for link previews (`og:image`, `og:url`) and a `canonical` link, which name sideblabs.com, and the way back to Side B Labs: a link at the top of every page (over the corner of The Last Herald's title picture and in its privacy pages' bar; first in ThreadMix's bar) and one in each footer.
 
-The two old repositories are still there and still published, because things point at them:
+The two old repositories are still there, because things point at them:
 
 - Google Play had the watch faces' privacy policy as `https://logge.github.io/last-herald/watchfaces/privacy/`. The same page is at `https://sideblabs.com/last-herald/watchfaces/privacy/`: give the Play Console that instead, if it hasn't got it. (The Last Herald's listing has its page here already.)
 - ThreadMix's installers are the `threadmix` repository's releases. The download buttons point there, and that doesn't need to change. (The Amiga version of The Last Herald is a release of this repository.)
 
-The Last Herald's old site is retired: change it only here. ThreadMix's has to be changed in both for as long as both are up. Now that the domain is up, the old ones could be replaced by a page that sends visitors on to the new address.
+The Last Herald's old site is retired, and ThreadMix's is switched off: change both only here. The Last Herald's could be replaced by a page that sends visitors on to the new address.
 
 ## Robin & Coco
 
