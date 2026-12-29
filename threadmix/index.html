@@ -214,7 +214,8 @@
           macOS <small>Apple Silicon &middot; 77 MB</small></a>
       </div>
       <div class="fine">Free. No account. Version <span id="ver">0.4.0</span> for Windows &middot;
-        <a href="https://github.com/logge/threadmix/releases">all releases</a></div>
+        <a href="https://github.com/logge/threadmix/releases">all releases</a><br>
+        Made for PCs with an NVIDIA RTX graphics card.</div>
     </div>
     <figure class="film">
       <a class="screen" href="https://www.youtube.com/watch?v=e4wCX6v0iSk" rel="noopener" data-film="ThreadMix: the pop band" aria-label="Watch the video of ThreadMix's pop band">
@@ -329,8 +330,9 @@
       <p class="lede">Four steps, and the first one only happens once.</p>
       <ol class="steps">
         <li><b>Choose your music folder</b>ThreadMix scans it in the background for tempo, key,
-          beats, energy and where the vocals are. The first scan takes minutes for a few albums and
-          hours for a big collection, but you can start as soon as the first tracks are done.</li>
+          beats, energy and where the vocals are. With an NVIDIA RTX card, the first scan takes
+          minutes for a few albums and hours for a big collection. You can start as soon as the first
+          tracks are done.</li>
         <li><b>Press Start</b>The DJ picks the records, beatmatches them and mixes them in.
           Give a song a heart, or block it, to steer what it plays.</li>
         <li><b>Talk to it</b>Ask for a mood, an energy, or a whole evening planned out. The language model
@@ -369,9 +371,10 @@
         distribution based on one, such as Linux Mint 21 or Pop!_OS 22.04. The AI parts need a processor
         from 2013 or later (with AVX2); without one the DJ plays without its language model.</td></tr>
       <tr><th>macOS</th><td>Version 0.1.1 for now. A Mac with Apple Silicon (M1 or later), macOS 14 or later.</td></tr>
-      <tr><th>Graphics</th><td>On Windows, an NVIDIA card (RTX 20-series or newer, with a recent driver)
-        makes the AI parts much faster. Without one, everything still works, just slower. On Linux the
-        graphics-card download runs the DJ's brain and the lyrics on any card with a Vulkan driver
+      <tr><th>Graphics</th><td>ThreadMix is made for Windows PCs with an NVIDIA RTX card (20-series or newer, with a
+        recent driver). It runs without one, but then each song can take minutes to analyse, and a big
+        collection can take days. The Linux downloads always analyse the songs on the processor, so expect
+        the same there. The Linux graphics-card download runs the DJ's brain and the lyrics on any card with a Vulkan driver
         (AMD, Intel or NVIDIA), and falls back to the processor without one; the processor-only
         download is smaller and always uses the processor.</td></tr>
       <tr><th>Memory</th><td>8 GB to play. 16 GB for the DJ's brain, the language model that
@@ -390,7 +393,7 @@
     <details>
       <summary>Running it on Linux</summary>
       <p>There are two Linux downloads. Take the graphics-card one unless you know the computer
-        has no graphics card worth the name: it runs the AI parts on the card through Vulkan, which
+        has no graphics card worth the name: it runs the DJ's brain and the lyrics on the card through Vulkan, which
         every current desktop's graphics driver includes, and on the processor where there is none.
         The processor-only one is the same app, smaller, and never touches the card.</p>
       <p>Either is an AppImage: one file, nothing to install. A downloaded file is not
