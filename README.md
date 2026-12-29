@@ -56,7 +56,7 @@ Where the pictures come from:
 | The Last Herald 2 | `last-herald-2.webp` | `last-herald-2/shots/title.png` |
 | Armada Zero: Firestorm | `armada-zero.png` | drawn from the game's own art (`tools/store/make_site_art.py scene` in the game's repository, `spaceshooter`) |
 | Robin & Coco | `robin-coco.png` | the Play feature graphic (`watchfaces/store/roomie`) |
-| ThreadMix Auto DJ | `threadmix.webp` | the turntable visualizer (`threadmix/assets/shots`) |
+| ThreadMix Auto DJ | `threadmix.webp` | the pop band visualizer, on the magic stage |
 | Cozy Chaos: Pixel Fireplace | `cozy-chaos.png` | the Play feature graphic (`holidayfireplace/store`) |
 | ESP32 projects | `gremlin-moods.png` | Gremlin's 15 moods in a row, 32 x 24 each, from `esp32/tools/sprite_preview.py`. `js/site.js` has the list of moods it shows, and which frame each is |
 | The Last Herald on the Amiga | `amiga.png` | the Amiga's own display (`last-herald/assets/amiga/square.png`) |

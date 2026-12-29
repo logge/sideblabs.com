@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ThreadMix Auto DJ</title>
-<meta name="description" content="A DJ that runs itself. Point it at your music and it plays one continuous, beatmatched mix, all night. Free for Windows and Linux.">
+<meta name="description" content="A DJ that runs itself. Point it at your music and it plays one continuous, beatmatched mix, all night, with a cartoon pop band and a light show that follow the music. Free for Windows, Linux and Mac.">
 <meta property="og:title" content="ThreadMix Auto DJ">
 <meta property="og:description" content="A DJ that runs itself. Point it at your music and it plays one continuous, beatmatched mix.">
-<meta property="og:image" content="https://sideblabs.com/threadmix/assets/shots/light-cycles.jpg">
+<meta property="og:image" content="https://sideblabs.com/threadmix/assets/shots/band-duet.jpg">
 <meta property="og:url" content="https://sideblabs.com/threadmix/">
 <link rel="canonical" href="https://sideblabs.com/threadmix/">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -113,6 +113,11 @@
   .film-frame { aspect-ratio: 16 / 9; background: #000; }
   .film-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
 
+  /* ---- the app's own window, under the heading ---- */
+  .window { margin: 0 0 32px; }
+  .window img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line);
+                box-shadow: 0 30px 80px rgba(0,0,0,0.45); }
+
   /* ---- features ---- */
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
@@ -128,6 +133,8 @@
                border: 1px solid var(--line); aspect-ratio: 16 / 9; background: #000; }
   .gallery img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
   .gallery a:hover img { transform: scale(1.04); }
+  .gallery .big { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
+  .gallery.two { grid-template-columns: 1fr 1fr; margin-bottom: 16px; }
   .gallery span { position: absolute; left: 0; right: 0; bottom: 0; padding: 18px 12px 8px; font-size: 13px;
                   color: #fff; background: linear-gradient(transparent, rgba(0,0,0,0.75)); }
 
@@ -161,10 +168,12 @@
     .hero .wrap, .how { grid-template-columns: 1fr; }
     .hero h1 { font-size: 40px; }
     .grid, .gallery { grid-template-columns: 1fr 1fr; }
+    .gallery .big { grid-row: auto; aspect-ratio: 16 / 9; }
     header nav { display: none; }
   }
   @media (max-width: 540px) {
-    .grid, .gallery { grid-template-columns: 1fr; }
+    .grid, .gallery.two { grid-template-columns: 1fr; }
+    .gallery { gap: 8px; }
     section { padding: 52px 0; }
     th { width: auto; }
     th, td { display: block; padding: 6px 0; border: 0; }
@@ -181,6 +190,7 @@
     <span class="name">ThreadMix</span>
     <nav>
       <a href="#features">Features</a>
+      <a href="#band">The band</a>
       <a href="#visuals">Visuals</a>
       <a href="#how">How it works</a>
       <a href="#download">Download</a>
@@ -203,15 +213,16 @@
         <a class="btn" id="dl-mac" href="https://github.com/logge/threadmix/releases/latest/download/ThreadMix-macOS.zip">
           macOS <small>Apple Silicon &middot; 77 MB</small></a>
       </div>
-      <div class="fine">Free. No account. Version <span id="ver">0.3.0</span> &middot;
+      <div class="fine">Free. No account. Version <span id="ver">0.4.0</span> for Windows &middot;
         <a href="https://github.com/logge/threadmix/releases">all releases</a></div>
     </div>
     <figure class="film">
-      <a class="screen" href="https://www.youtube.com/watch?v=RaKkexU7fUg" rel="noopener" data-film="ThreadMix Auto DJ" aria-label="Watch the video of ThreadMix">
-        <img src="assets/shots/light-cycles.jpg" alt="The light-cycle visualizer: two glowing bikes racing across a neon grid">
+      <a class="screen" href="https://www.youtube.com/watch?v=e4wCX6v0iSk" rel="noopener" data-film="ThreadMix: the pop band" aria-label="Watch the video of ThreadMix's pop band">
+        <img src="assets/shots/band-duet.jpg" width="1280" height="720" alt="ThreadMix's cartoon pop band on a golden stage: a man and a woman singing, two dancers, a drummer and a guitarist, with confetti falling">
         <span class="play" aria-hidden="true"><svg viewBox="0 0 16 16"><path fill="currentColor" d="M4 2l10 6-10 6z"/></svg></span>
       </a>
-      <figcaption class="caption">ThreadMix in a minute and a half.</figcaption>
+      <figcaption class="caption">New: a pop band that sings, plays and dances to your music. There is also
+        <a href="https://www.youtube.com/watch?v=RaKkexU7fUg" rel="noopener" data-film="ThreadMix Auto DJ">ThreadMix in a minute and a half</a>.</figcaption>
     </figure>
   </div>
 </section>
@@ -221,6 +232,11 @@
     <h2>What it does</h2>
     <p class="lede">Everything a DJ does between records, and some things they don't: the
       choosing, the mixing, the talking, and a light show.</p>
+    <figure class="window">
+      <img src="assets/shots/window.webp" width="2100" height="1086" loading="lazy" alt="ThreadMix's window: the pop band on a club stage, the two songs being mixed below it, and the energy, the next songs and the chat with the DJ on the right">
+      <figcaption class="caption">The window in the middle of a mix: the visuals, the song going out and the one coming in,
+        and on the right the energy, what comes next and the chat.</figcaption>
+    </figure>
     <div class="grid">
       <div class="card"><div class="dot c"></div><h3>Mixes like a DJ</h3>
         <p>Beatmatched, key-aware blends. Splits songs into vocals, drums, bass and the rest,
@@ -235,29 +251,72 @@
         <p>Transcribes lyrics, for a lyrics visualizer and a keep-it-clean mode that skips
           explicit songs.</p></div>
       <div class="card"><div class="dot c"></div><h3>A light show</h3>
-        <p>More than a dozen visualizers that move with the music, a festival main stage among
-          them, and a party view big enough to read from across the room.</p></div>
+        <p>Nineteen visualizers that move with the music, from a lava lamp to a festival main
+          stage, and a party view big enough to read from across the room.</p></div>
       <div class="card"><div class="dot o"></div><h3>Stays on your computer</h3>
         <p>Your music and everything the AI does stay on your machine. The models download once;
           nothing you play is sent anywhere.</p></div>
+      <div class="card"><div class="dot c"></div><h3>A band on stage</h3>
+        <p>A cartoon pop band sings, plays and dances to whatever is on, dressed for the kind of
+          music. <a href="#band">Meet the band</a>.</p></div>
+      <div class="card"><div class="dot o"></div><h3>Your phone is the remote</h3>
+        <p>Scan a code and run the set from the phone's browser: skip, volume, energy and chat. Hear
+          the set on the phone too, or watch the visuals there. For Windows.</p></div>
+      <div class="card"><div class="dot c"></div><h3>Music from all around</h3>
+        <p>With 5.1 or 7.1 speakers, the next song arrives from behind you and moves to the front as
+          it takes over. Turn it on in Settings &gt; Playback. For Windows.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="band">
+  <div class="wrap">
+    <h2>A band for your music</h2>
+    <p class="lede">One of the visualizers is a cartoon pop band that performs whatever is playing.
+      Nothing is filmed or prepared for a song: they do it with every record in your collection.</p>
+    <div class="gallery two">
+      <a href="assets/shots/band-magic.jpg"><img src="assets/shots/band-magic-small.jpg" alt="The band among floating crystals and purple smoke, the singer in a violet and black jacket" loading="lazy"><span>The magic stage</span></a>
+      <a href="assets/shots/band-club.jpg"><img src="assets/shots/band-club-small.jpg" alt="The band in neon clothes among light tubes and lasers, with steam and confetti" loading="lazy"><span>The club</span></a>
+      <a href="assets/shots/band-rock.jpg"><img src="assets/shots/band-rock-small.jpg" alt="The band in leather and ripped jeans under red lamps, with lightning behind the drums" loading="lazy"><span>The rock stage</span></a>
+      <a href="assets/shots/band-glamour.jpg"><img src="assets/shots/band-glamour-small.jpg" alt="The band in velvet and sequins under chandeliers, with gold confetti on the floor" loading="lazy"><span>The glamour stage</span></a>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>They follow the song</h3>
+        <p>The singer's lips follow the vocals, the dancers follow the beat, and the drummer, the
+          guitarist and the bass player play what is heard. They wait through a quiet intro, and the big
+          drops get steam and confetti.</p></div>
+      <div class="card"><h3>A woman, a man, or both</h3>
+        <p>The voice in the song decides who sings, and duets are sung by both. When one song blends
+          into the next, one singer can walk off while the other walks on.</p></div>
+      <div class="card"><h3>Dressed for the occasion</h3>
+        <p>Four stages, each with clothes of its own, chosen by the kind of music. They change when a
+          new song starts, and take a bow together when the set is over.</p></div>
+    </div>
+    <p class="fine">In the Windows version. The singing follows each song's separated vocals, so get
+      <b>A better DJ</b> when the app offers its models.</p>
   </div>
 </section>
 
 <section id="visuals">
   <div class="wrap">
     <h2>Visuals</h2>
-    <p class="lede">Each one reacts to the beat, the bass and the vocals, and they change on their
-      own through the night. A few of them:</p>
+    <p class="lede">All redrawn, and most of them now wear colours that come from the key of the song.
+      They react to the beat, the bass and the vocals, and change on their own through the night. Some of them:</p>
     <div class="gallery">
-      <a href="assets/shots/pirates.jpg"><img src="assets/shots/pirates-small.jpg" alt="A pixel-art pirate harbour" loading="lazy"><span>Pirate harbour</span></a>
-      <a href="assets/shots/light-cycles.jpg"><img src="assets/shots/light-cycles-small.jpg" alt="Light cycles on a neon grid" loading="lazy"><span>Light cycles</span></a>
-      <a href="assets/shots/turntable.jpg"><img src="assets/shots/turntable-small.jpg" alt="A turntable with a spinning record" loading="lazy"><span>Turntable</span></a>
-      <a href="assets/shots/aurora.jpg"><img src="assets/shots/aurora-small.jpg" alt="Northern lights over a lake" loading="lazy"><span>Aurora</span></a>
-      <a href="assets/shots/lava-lamp.jpg"><img src="assets/shots/lava-lamp-small.jpg" alt="A lava lamp" loading="lazy"><span>Lava lamp</span></a>
-      <a href="assets/shots/soda-can.jpg"><img src="assets/shots/soda-can-small.jpg" alt="A cola can with ice cubes" loading="lazy"><span>Soda can</span></a>
-      <a href="assets/shots/ink.jpg"><img src="assets/shots/ink-small.jpg" alt="Coloured ink swirling in water" loading="lazy"><span>Ink in water</span></a>
-      <a href="assets/shots/oscilloscope.jpg"><img src="assets/shots/oscilloscope-small.jpg" alt="A green oscilloscope screen" loading="lazy"><span>Oscilloscope</span></a>
+      <a class="big" href="assets/shots/festival.jpg"><img src="assets/shots/festival-small.jpg" width="1280" height="720" alt="A festival main stage at night, blue and gold beams over a crowd with raised hands" loading="lazy"><span>Festival main stage</span></a>
+      <a href="assets/shots/pirates.jpg"><img src="assets/shots/pirates-small.jpg" alt="A pixel-art pirate harbour, with a ship, fireworks and a dancing crew" loading="lazy"><span>Pirate harbour</span></a>
+      <a href="assets/shots/tavern.jpg"><img src="assets/shots/tavern-small.jpg" alt="A pixel-art pirate tavern with a skeleton at the decks" loading="lazy"><span>Pirate tavern</span></a>
+      <a href="assets/shots/light-cycles.jpg"><img src="assets/shots/light-cycles-small.jpg" alt="Two light cycles racing round an arena, one blue and one orange" loading="lazy"><span>Light cycles</span></a>
+      <a href="assets/shots/liquid-metal.jpg"><img src="assets/shots/liquid-metal-small.jpg" alt="A ball of black liquid metal, spiked by the music" loading="lazy"><span>Liquid metal</span></a>
+      <a href="assets/shots/turntable.jpg"><img src="assets/shots/turntable-small.jpg" alt="A turntable ringed with light, a ThreadMix record on it" loading="lazy"><span>Turntable</span></a>
+      <a href="assets/shots/aurora.jpg"><img src="assets/shots/aurora-small.jpg" alt="Northern lights over mountains, a lake and a lit cabin" loading="lazy"><span>Aurora</span></a>
+      <a href="assets/shots/eclipse.jpg"><img src="assets/shots/eclipse-small.jpg" alt="Glowing ridges under a total eclipse of the sun" loading="lazy"><span>Eclipse</span></a>
+      <a href="assets/shots/led-wall.jpg"><img src="assets/shots/led-wall-small.jpg" alt="A wall of coloured lamps showing a sunset over a grid" loading="lazy"><span>LED wall</span></a>
+      <a href="assets/shots/lava-lamp.jpg"><img src="assets/shots/lava-lamp-small.jpg" alt="Three lava lamps against a violet wall" loading="lazy"><span>Lava lamps</span></a>
+      <a href="assets/shots/stem-reactor.jpg"><img src="assets/shots/stem-reactor-small.jpg" alt="A ring of waveform for each part of the song, round a burning core" loading="lazy"><span>Stem reactor</span></a>
+      <a href="assets/shots/ink.jpg"><img src="assets/shots/ink-small.jpg" alt="Coloured ink swirling in dark water" loading="lazy"><span>Ink in water</span></a>
+      <a href="assets/shots/oscilloscope.jpg"><img src="assets/shots/oscilloscope-small.jpg" alt="A green trace on an old oscilloscope" loading="lazy"><span>Oscilloscope</span></a>
+      <a href="assets/shots/soda-can.jpg"><img src="assets/shots/soda-can-small.jpg" alt="A wet soda can among ice cubes" loading="lazy"><span>Soda can</span></a>
       <a href="assets/shots/tunnel.jpg"><img src="assets/shots/tunnel-small.jpg" alt="A tunnel made of the music's spectrum" loading="lazy"><span>Spectrum tunnel</span></a>
     </div>
   </div>
@@ -272,15 +331,15 @@
         <li><b>Choose your music folder</b>ThreadMix scans it in the background for tempo, key,
           beats, energy and where the vocals are. The first scan takes minutes for a few albums and
           hours for a big collection, but you can start as soon as the first tracks are done.</li>
-        <li><b>Press Start set</b>The DJ picks the records, beatmatches them and mixes them in.
-          Thumbs up or down on a track steers what it plays.</li>
-        <li><b>Talk to it</b>Ask for a mood, an energy, or a whole evening planned out. Chat is
-          turned on in Settings &gt; Playback, so the language model is only loaded when you want it.</li>
+        <li><b>Press Start</b>The DJ picks the records, beatmatches them and mixes them in.
+          Give a song a heart, or block it, to steer what it plays.</li>
+        <li><b>Talk to it</b>Ask for a mood, an energy, or a whole evening planned out. The language model
+          behind it is turned on in Settings &gt; Playback, so it is only loaded when you want it.</li>
         <li><b>Press Party</b>Big visuals and what's playing, for a screen at the party.</li>
       </ol>
     </div>
     <div>
-      <img src="assets/shots/welcome.png" alt="The welcome screen: choose a music folder and pick which AI models to download" loading="lazy">
+      <img src="assets/shots/welcome.webp" width="1170" height="1060" style="height: auto" alt="The welcome screen: choose a music folder and pick which AI models to download" loading="lazy">
       <div class="caption">The first launch asks for your music folder and offers the AI models, with
         what each one adds and how big it is.</div>
     </div>
@@ -291,7 +350,8 @@
   <div class="wrap">
     <h2>Download</h2>
     <p class="lede">The download has the app. The AI models are optional and download from inside
-      the app on first launch, from each model's publisher.</p>
+      the app on first launch, from each model's publisher. The band, the new visuals, the new window and
+      the phone remote are in the Windows version. The Linux and Mac downloads are earlier versions, without them.</p>
     <div class="buttons" style="margin-bottom: 36px">
       <a class="btn primary" href="https://github.com/logge/threadmix/releases/latest/download/ThreadMix-Windows-Setup.exe">
         Download for Windows <small>1.4 GB</small></a>
@@ -305,10 +365,10 @@
 
     <table>
       <tr><th>Windows</th><td>Windows 10 or 11, 64-bit.</td></tr>
-      <tr><th>Linux (beta)</th><td>64-bit PC: Ubuntu 22.04, Debian 12, Fedora 36 or newer, or a
+      <tr><th>Linux (beta)</th><td>Version 0.3.0 for now. 64-bit PC: Ubuntu 22.04, Debian 12, Fedora 36 or newer, or a
         distribution based on one, such as Linux Mint 21 or Pop!_OS 22.04. The AI parts need a processor
         from 2013 or later (with AVX2); without one the DJ plays without its language model.</td></tr>
-      <tr><th>macOS</th><td>A Mac with Apple Silicon (M1 or later), macOS 14 or later.</td></tr>
+      <tr><th>macOS</th><td>Version 0.1.1 for now. A Mac with Apple Silicon (M1 or later), macOS 14 or later.</td></tr>
       <tr><th>Graphics</th><td>On Windows, an NVIDIA card (RTX 20-series or newer, with a recent driver)
         makes the AI parts much faster. Without one, everything still works, just slower. On Linux the
         graphics-card download runs the DJ's brain and the lyrics on any card with a Vulkan driver
@@ -375,7 +435,7 @@
           Google's Gemma model, so you accept Google's
           <a href="https://ai.google.dev/gemma/terms">Gemma terms</a> to download it.</li>
       </ul>
-      <p>You can change your mind later in Settings &gt; Manage models.</p>
+      <p>You can change your mind later in Settings &gt; Models &amp; voice.</p>
     </details>
     <details>
       <summary>Where does it keep things?</summary>
@@ -415,7 +475,8 @@
         <a href="https://onnxruntime.ai">ONNX Runtime</a>, Signalsmith Stretch and libebur128 (MIT),
         <a href="https://github.com/espeak-ng/espeak-ng">espeak-ng</a> (GPL v3 or later), libvorbis (BSD),
         dr_libs, stb and SQLite (public domain), and on Windows NVIDIA's CUDA and cuDNN runtime libraries
-        under NVIDIA's redistribution terms. On Linux it uses the system's ALSA and libcurl, and the
+        under NVIDIA's redistribution terms and, for the phone, libdatachannel (MPL 2.0), Mbed TLS, Opus and
+        cpp-httplib. On Linux it uses the system's ALSA and libcurl, and the
         AppImage carries a few of the system's libraries, each with its licence. The full list is in the
         <code>licenses</code> folder next to the app on Windows, inside the AppImage on Linux, inside the
         app on a Mac (Contents/Resources), and in the source code.</p>
