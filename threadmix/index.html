@@ -7,7 +7,7 @@
 <meta name="description" content="A DJ that runs itself. Point it at your music and it plays one continuous, beatmatched mix, all night, with a cartoon pop band and a light show that follow the music. Free for Windows, Linux and Mac.">
 <meta property="og:title" content="ThreadMix Auto DJ">
 <meta property="og:description" content="A DJ that runs itself. Point it at your music and it plays one continuous, beatmatched mix.">
-<meta property="og:image" content="https://sideblabs.com/threadmix/assets/shots/band-duet.jpg">
+<meta property="og:image" content="https://sideblabs.com/threadmix/assets/shots/band-film.jpg">
 <meta property="og:url" content="https://sideblabs.com/threadmix/">
 <link rel="canonical" href="https://sideblabs.com/threadmix/">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -135,6 +135,7 @@
   .gallery a:hover img { transform: scale(1.04); }
   .gallery .big { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
   .gallery.two { grid-template-columns: 1fr 1fr; margin-bottom: 16px; }
+  .gallery .wide { grid-column: 1 / -1; }
   .gallery span { position: absolute; left: 0; right: 0; bottom: 0; padding: 18px 12px 8px; font-size: 13px;
                   color: #fff; background: linear-gradient(transparent, rgba(0,0,0,0.75)); }
 
@@ -213,16 +214,16 @@
         <a class="btn" id="dl-mac" href="https://github.com/logge/threadmix/releases/latest/download/ThreadMix-macOS.zip">
           macOS <small>Apple Silicon &middot; 77 MB</small></a>
       </div>
-      <div class="fine">Free. No account. Version <span id="ver">0.4.0</span> for Windows &middot;
+      <div class="fine">Free. No account. Version <span id="ver">0.5.0</span> for Windows &middot;
         <a href="https://github.com/logge/threadmix/releases">all releases</a><br>
         Made for PCs with an NVIDIA RTX graphics card.</div>
     </div>
     <figure class="film">
-      <a class="screen" href="https://www.youtube.com/watch?v=e4wCX6v0iSk" rel="noopener" data-film="ThreadMix: the pop band" aria-label="Watch the video of ThreadMix's pop band">
-        <img src="assets/shots/band-duet.jpg" width="1280" height="720" alt="ThreadMix's cartoon pop band on a golden stage: a man and a woman singing, two dancers, a drummer and a guitarist, with confetti falling">
+      <a class="screen" href="https://www.youtube.com/watch?v=5mEjgopTDsk" rel="noopener" data-film="ThreadMix: the pop band" aria-label="Watch the video of ThreadMix's pop band">
+        <img src="assets/shots/band-film.jpg" width="1280" height="720" alt="Four of ThreadMix's cartoon band, each on another stage: a singer in violet, a dancer in club clothes, a dancer playing the cello and a man singing">
         <span class="play" aria-hidden="true"><svg viewBox="0 0 16 16"><path fill="currentColor" d="M4 2l10 6-10 6z"/></svg></span>
       </a>
-      <figcaption class="caption">New: a pop band that sings, plays and dances to your music. There is also
+      <figcaption class="caption">New in 0.5: the pop band has a synth player, and turns into an orchestra. There is also
         <a href="https://www.youtube.com/watch?v=RaKkexU7fUg" rel="noopener" data-film="ThreadMix Auto DJ">ThreadMix in a minute and a half</a>.</figcaption>
     </figure>
   </div>
@@ -234,7 +235,7 @@
     <p class="lede">Everything a DJ does between records, and some things they don't: the
       choosing, the mixing, the talking, and a light show.</p>
     <figure class="window">
-      <img src="assets/shots/window.webp" width="2100" height="1086" loading="lazy" alt="ThreadMix's window: the pop band on a club stage, the two songs being mixed below it, and the energy, the next songs and the chat with the DJ on the right">
+      <img src="assets/shots/window.webp" width="2100" height="1086" loading="lazy" alt="ThreadMix's window: the pop band on a magic stage, the two songs being mixed below it, and the energy, the next songs and the chat with the DJ on the right">
       <figcaption class="caption">The window in the middle of a mix: the visuals, the song going out and the one coming in,
         and on the right the energy, what comes next and the chat.</figcaption>
     </figure>
@@ -276,24 +277,34 @@
     <p class="lede">One of the visualizers is a cartoon pop band that performs whatever is playing.
       Nothing is filmed or prepared for a song: they do it with every record in your collection.</p>
     <div class="gallery two">
-      <a href="assets/shots/band-magic.jpg"><img src="assets/shots/band-magic-small.jpg" alt="The band among floating crystals and purple smoke, the singer in a violet and black jacket" loading="lazy"><span>The magic stage</span></a>
-      <a href="assets/shots/band-club.jpg"><img src="assets/shots/band-club-small.jpg" alt="The band in neon clothes among light tubes and lasers, with steam and confetti" loading="lazy"><span>The club</span></a>
-      <a href="assets/shots/band-rock.jpg"><img src="assets/shots/band-rock-small.jpg" alt="The band in leather and ripped jeans under red lamps, with lightning behind the drums" loading="lazy"><span>The rock stage</span></a>
-      <a href="assets/shots/band-glamour.jpg"><img src="assets/shots/band-glamour-small.jpg" alt="The band in velvet and sequins under chandeliers, with gold confetti on the floor" loading="lazy"><span>The glamour stage</span></a>
+      <a href="assets/shots/band-magic.jpg"><img src="assets/shots/band-magic-small.jpg" alt="The band among floating crystals and purple smoke, the singer in a violet and black jacket and a synth player in teal behind her" loading="lazy"><span>The magic stage</span></a>
+      <a href="assets/shots/band-club.jpg"><img src="assets/shots/band-club-small.jpg" alt="The band in neon clothes among light tubes and lasers, with confetti on the floor" loading="lazy"><span>The club</span></a>
+      <a href="assets/shots/band-rock.jpg"><img src="assets/shots/band-rock-small.jpg" alt="The band in leather and ripped jeans under green and blue lamps, the dancers drawing ribbons of light" loading="lazy"><span>The rock stage</span></a>
+      <a href="assets/shots/band-glamour.jpg"><img src="assets/shots/band-glamour-small.jpg" alt="The band in velvet and sequins before a golden sun, a man and a woman singing together" loading="lazy"><span>The glamour stage</span></a>
+      <a class="wide" href="assets/shots/band-orchestra.jpg"><img src="assets/shots/band-orchestra-small.jpg" alt="The band as an orchestra: the singer conducts, the others play flute, harp, violin, timpani, cello and double bass" loading="lazy"><span>The orchestra, for calm songs that nobody sings</span></a>
     </div>
     <div class="grid">
       <div class="card"><h3>They follow the song</h3>
         <p>The singer's lips follow the vocals, the dancers follow the beat, and the drummer, the
-          guitarist and the bass player play what is heard. They wait through a quiet intro, and the big
-          drops get steam and confetti.</p></div>
+          guitarist, the bass player and the synth player play what is heard. They wait through a quiet
+          intro, and the big drops get steam and confetti.</p></div>
       <div class="card"><h3>A woman, a man, or both</h3>
         <p>The voice in the song decides who sings, and duets are sung by both. When one song blends
           into the next, one singer can walk off while the other walks on.</p></div>
       <div class="card"><h3>Dressed for the occasion</h3>
         <p>Four stages, each with clothes of its own, chosen by the kind of music. They change when a
           new song starts, and take a bow together when the set is over.</p></div>
+      <div class="card"><h3>An orchestra when nobody sings</h3>
+        <p>In a calm song without a voice, the singer takes up the baton and conducts. The dancers play
+          violin and cello, and the others flute, double bass, harp and timpani.</p></div>
+      <div class="card"><h3>The right instrument</h3>
+        <p>If there is no guitar in the song, the guitarist picks up a keytar instead. And nobody
+          mouths along to an instrumental.</p></div>
+      <div class="card"><h3>They get bored too</h3>
+        <p>When no music is playing they stand about for a while, and then somebody has an idea. Leave
+          the band on the screen and see what they get up to.</p></div>
     </div>
-    <p class="fine">In the Windows version. The singing follows each song's separated vocals, so get
+    <p class="fine">In the Windows version. The band goes by each song's separated parts and its sound fingerprint, so get
       <b>A better DJ</b> when the app offers its models.</p>
   </div>
 </section>
